@@ -35,7 +35,7 @@
     <x>20</x>
     <y>330</y>
     <width>690</width>
-    <height>600</height>
+    <height>480</height>
     <style>3</style>
     <background_color>
       <color name="BACKGROUND" red="220" green="225" blue="221">
@@ -44,7 +44,7 @@
     <widget type="rectangle" version="2.0.0">
       <name>Configuration_rectangle</name>
       <width>690</width>
-      <height>600</height>
+      <height>480</height>
       <line_width>2</line_width>
       <line_color>
         <color name="GROUP-BORDER" red="150" green="155" blue="151">
@@ -58,11 +58,11 @@
       <corner_height>10</corner_height>
     </widget>
     <widget type="rectangle" version="2.0.0">
-      <name>Masking_rectangle</name>
+      <name>Filter_rectangle</name>
       <x>20</x>
       <y>50</y>
       <width>370</width>
-      <height>100</height>
+      <height>160</height>
       <line_width>2</line_width>
       <line_color>
         <color name="GROUP-BORDER" red="150" green="155" blue="151">
@@ -75,159 +75,138 @@
       <corner_width>10</corner_width>
       <corner_height>10</corner_height>
     </widget>
-      <widget type="rectangle" version="2.0.0">
-        <name>Filter_rectangle</name>
-        <x>20</x>
-        <y>170</y>
-        <width>370</width>
-        <height>160</height>
-        <line_width>2</line_width>
-        <line_color>
-          <color name="GROUP-BORDER" red="150" green="155" blue="151">
-          </color>
-        </line_color>
-        <background_color>
-          <color name="GROUP-BACKGROUND" red="200" green="205" blue="201">
-          </color>
-        </background_color>
-        <corner_width>10</corner_width>
-        <corner_height>10</corner_height>
-      </widget>
-      <widget type="label" version="2.0.0">
-        <name>Filter_title</name>
-        <text>Filter (moving average)</text>
-        <x>20</x>
-        <y>170</y>
-        <width>370</width>
-        <height>40</height>
-        <font>
-          <font name="Header 3" family="Liberation Sans" style="BOLD" size="16.0">
-          </font>
+    <widget type="label" version="2.0.0">
+      <name>Filter_title</name>
+      <text>Filter (moving average)</text>
+      <x>20</x>
+      <y>50</y>
+      <width>370</width>
+      <height>40</height>
+      <font>
+        <font name="Header 3" family="Liberation Sans" style="BOLD" size="16.0">
         </font>
-        <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="label" version="2.0.0">
-        <name>FilterOff_label</name>
-        <text>Off</text>
-        <x>70</x>
-        <y>225</y>
-        <width>40</width>
-        <height>20</height>
-        <horizontal_alignment>2</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="slide_button" version="2.0.0">
-        <name>Filter_slide</name>
-        <pv_name>$(acc):$(sys)_$(group)_$(num):Avg_s</pv_name>
-        <label></label>
-        <x>120</x>
-        <y>225</y>
-        <width>50</width>
-        <height>20</height>
-        <border_alarm_sensitive>false</border_alarm_sensitive>
-      </widget>
-      <widget type="label" version="2.0.0">
-        <name>FilterOn_label</name>
-        <text>On</text>
-        <x>180</x>
-        <y>225</y>
-        <width>40</width>
-        <height>20</height>
-        <horizontal_alignment>0</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="textupdate" version="2.0.0">
-        <name>Filter_update</name>
-        <pv_name>$(acc):$(sys)_$(group)_$(num):Avg_r</pv_name>
-        <x>250</x>
-        <y>220</y>
-        <width>120</width>
-        <height>30</height>
-        <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="label" version="2.0.0">
-        <name>FilterLen_label</name>
-        <text>Window:</text>
-        <x>30</x>
-        <y>260</y>
-        <width>80</width>
-        <height>30</height>
-        <horizontal_alignment>2</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="textentry" version="3.0.0">
-        <name>FilterLen_entry</name>
-        <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgLen_s</pv_name>
-        <x>120</x>
-        <y>260</y>
-        <width>60</width>
-        <height>30</height>
-        <horizontal_alignment>1</horizontal_alignment>
-        <tooltip>Common to all $(adc) channels, 1..128 samples</tooltip>
-      </widget>
-      <widget type="textupdate" version="2.0.0">
-        <name>FilterLen_update</name>
-        <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgLen_r</pv_name>
-        <x>190</x>
-        <y>260</y>
-        <width>50</width>
-        <height>30</height>
-        <show_units>false</show_units>
-        <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="textupdate" version="2.0.0">
-        <name>FilterWindow_update</name>
-        <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgWindow_r</pv_name>
-        <x>250</x>
-        <y>260</y>
-        <width>120</width>
-        <height>30</height>
-        <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="label" version="2.0.0">
-        <name>FilterGain_label</name>
-        <text>Gain:</text>
-        <x>30</x>
-        <y>295</y>
-        <width>80</width>
-        <height>30</height>
-        <horizontal_alignment>2</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="textentry" version="3.0.0">
-        <name>FilterGain_entry</name>
-        <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgGain_s</pv_name>
-        <x>120</x>
-        <y>295</y>
-        <width>60</width>
-        <height>30</height>
-        <horizontal_alignment>1</horizontal_alignment>
-        <tooltip>Common to all $(adc) channels, 1 = plain average</tooltip>
-      </widget>
-      <widget type="textupdate" version="2.0.0">
-        <name>FilterGain_update</name>
-        <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgGain_r</pv_name>
-        <x>190</x>
-        <y>295</y>
-        <width>50</width>
-        <height>30</height>
-        <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
-      <widget type="label" version="2.0.0">
-        <name>FilterCommon_label</name>
-        <text>(all $(adc) channels)</text>
-        <x>250</x>
-        <y>295</y>
-        <width>120</width>
-        <height>30</height>
-        <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>1</vertical_alignment>
-      </widget>
+      </font>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>FilterOff_label</name>
+      <text>Off</text>
+      <x>70</x>
+      <y>105</y>
+      <width>40</width>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="slide_button" version="2.0.0">
+      <name>Filter_slide</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(num):Avg_s</pv_name>
+      <label></label>
+      <x>120</x>
+      <y>105</y>
+      <width>50</width>
+      <height>20</height>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>FilterOn_label</name>
+      <text>On</text>
+      <x>180</x>
+      <y>105</y>
+      <width>40</width>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Filter_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(num):Avg_r</pv_name>
+      <x>250</x>
+      <y>100</y>
+      <width>120</width>
+      <height>30</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>FilterLen_label</name>
+      <text>Window:</text>
+      <x>30</x>
+      <y>140</y>
+      <width>80</width>
+      <height>30</height>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>FilterLen_entry</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgLen_s</pv_name>
+      <x>120</x>
+      <y>140</y>
+      <width>60</width>
+      <height>30</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <tooltip>Common to all $(adc) channels, 1..128 samples</tooltip>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>FilterLen_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgLen_r</pv_name>
+      <x>190</x>
+      <y>140</y>
+      <width>50</width>
+      <height>30</height>
+      <show_units>false</show_units>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>FilterWindow_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgWindow_r</pv_name>
+      <x>250</x>
+      <y>140</y>
+      <width>120</width>
+      <height>30</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>FilterGain_label</name>
+      <text>Gain:</text>
+      <x>30</x>
+      <y>175</y>
+      <width>80</width>
+      <height>30</height>
+      <horizontal_alignment>2</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textentry" version="3.0.0">
+      <name>FilterGain_entry</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgGain_s</pv_name>
+      <x>120</x>
+      <y>175</y>
+      <width>60</width>
+      <height>30</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <tooltip>Common to all $(adc) channels, 1 = plain average</tooltip>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>FilterGain_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)AvgGain_r</pv_name>
+      <x>190</x>
+      <y>175</y>
+      <width>50</width>
+      <height>30</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>FilterCommon_label</name>
+      <text>(all $(adc) channels)</text>
+      <x>250</x>
+      <y>175</y>
+      <width>120</width>
+      <height>30</height>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
     <widget type="label" version="2.0.0">
       <name>Configuration_title</name>
       <text>Configuration</text>
@@ -247,7 +226,7 @@
     <widget type="group" version="3.0.0">
       <name>Threshold_group</name>
       <x>20</x>
-      <y>350</y>
+      <y>230</y>
       <width>370</width>
       <height>230</height>
       <style>3</style>
@@ -396,7 +375,7 @@
     <widget type="group" version="3.0.0">
       <name>Counters_group</name>
       <x>410</x>
-      <y>350</y>
+      <y>230</y>
       <width>260</width>
       <height>230</height>
       <style>3</style>
@@ -535,7 +514,7 @@
     <widget type="rectangle" version="2.0.0">
       <name>Scaling_rectangle</name>
       <x>410</x>
-      <y>50</y>
+      <y>49</y>
       <width>260</width>
       <height>170</height>
       <line_width>2</line_width>
@@ -554,7 +533,7 @@
       <name>Scaling_label</name>
       <text>Coeff:</text>
       <x>420</x>
-      <y>90</y>
+      <y>89</y>
       <width>50</width>
       <height>30</height>
       <horizontal_alignment>2</horizontal_alignment>
@@ -564,16 +543,17 @@
       <name>Scaling_entry</name>
       <pv_name>$(acc):$(sys)_$(group)_$(num):ThreshCoeff_s</pv_name>
       <x>480</x>
-      <y>90</y>
+      <y>89</y>
       <width>80</width>
       <height>30</height>
+      <format>2</format>
       <border_alarm_sensitive>false</border_alarm_sensitive>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Scaling_update</name>
       <pv_name>$(acc):$(sys)_$(group)_$(num):ThreshCoeff_r</pv_name>
       <x>570</x>
-      <y>90</y>
+      <y>89</y>
       <width>80</width>
       <height>30</height>
       <format>2</format>
@@ -584,7 +564,7 @@
       <name>Offset_label</name>
       <text>Offset:</text>
       <x>420</x>
-      <y>130</y>
+      <y>129</y>
       <width>50</width>
       <height>30</height>
       <horizontal_alignment>2</horizontal_alignment>
@@ -594,16 +574,17 @@
       <name>Offset_entry</name>
       <pv_name>$(acc):$(sys)_$(group)_$(num):ThreshOffset_s</pv_name>
       <x>480</x>
-      <y>130</y>
+      <y>129</y>
       <width>80</width>
       <height>30</height>
+      <format>2</format>
       <border_alarm_sensitive>false</border_alarm_sensitive>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Offset_update</name>
       <pv_name>$(acc):$(sys)_$(group)_$(num):ThreshOffset_r</pv_name>
       <x>570</x>
-      <y>130</y>
+      <y>129</y>
       <width>80</width>
       <height>30</height>
       <horizontal_alignment>1</horizontal_alignment>
@@ -613,7 +594,7 @@
       <name>Scaling_title</name>
       <text>Scaling</text>
       <x>410</x>
-      <y>50</y>
+      <y>49</y>
       <width>260</width>
       <height>40</height>
       <font>
@@ -627,64 +608,11 @@
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Masking_title</name>
-      <text>Masking</text>
-      <x>20</x>
-      <y>50</y>
-      <width>370</width>
-      <height>40</height>
-      <font>
-        <font name="Header 3" family="Liberation Sans" style="BOLD" size="16.0">
-        </font>
-      </font>
-      <background_color>
-        <color name="RED-BORDER" red="150" green="8" blue="16">
-        </color>
-      </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="slide_button" version="2.0.0">
-      <name>Slide Button</name>
-      <pv_name>$(acc):$(sys)_$(group)_$(num):Masking_s</pv_name>
-      <label></label>
-      <x>120</x>
-      <y>105</y>
-      <width>50</width>
-      <height>20</height>
-      <off_color>
-        <color name="WARNING" red="252" green="242" blue="17">
-        </color>
-      </off_color>
-      <on_color>
-        <color name="Button_Background" red="210" green="210" blue="210">
-        </color>
-      </on_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Masking_update</name>
-      <pv_name>$(acc):$(sys)_$(group)_$(num):Masking_r</pv_name>
-      <x>250</x>
-      <y>100</y>
-      <width>120</width>
-      <height>30</height>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Off_label</name>
-      <text>Not included</text>
-      <x>30</x>
-      <y>105</y>
-      <width>90</width>
-    </widget>
     <widget type="textentry" version="3.0.0">
       <name>Unit_entry</name>
       <pv_name>$(acc):$(sys)_$(group)_$(num):Unit_s</pv_name>
       <x>480</x>
-      <y>170</y>
+      <y>169</y>
       <width>80</width>
       <height>30</height>
     </widget>
@@ -692,7 +620,7 @@
       <name>Unit_label</name>
       <text>Unit:</text>
       <x>430</x>
-      <y>170</y>
+      <y>169</y>
       <width>40</width>
       <height>30</height>
       <horizontal_alignment>2</horizontal_alignment>
@@ -712,16 +640,9 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
       </actions>
       <text>Refresh</text>
       <x>570</x>
-      <y>170</y>
+      <y>169</y>
       <width>80</width>
       <tooltip>$(actions)</tooltip>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>On_label</name>
-      <text>Included</text>
-      <x>160</x>
-      <y>105</y>
-      <width>60</width>
     </widget>
   </widget>
   <widget type="label" version="2.0.0">
@@ -810,7 +731,7 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
           <value>0</value>
           <label></label>
           <color>
-            <color name="On" red="70" green="255" blue="70">
+            <color name="On" red="0" green="255" blue="0">
             </color>
           </color>
         </state>
@@ -910,7 +831,7 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
   <widget type="group" version="3.0.0">
     <name>Plot_group</name>
     <x>20</x>
-    <y>950</y>
+    <y>830</y>
     <width>690</width>
     <height>420</height>
     <style>3</style>
@@ -1024,16 +945,14 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
       <y>245</y>
       <width>50</width>
       <height>20</height>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
       <tooltip>FPS spike filter, common to all $(adc) channels</tooltip>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
     </widget>
     <widget type="led" version="2.0.0">
       <name>SpikeFilter_led</name>
       <pv_name>$(acc):$(sys)_$(group)_$(gen_num):$(adc)SpikeFilter_r</pv_name>
       <x>650</x>
       <y>245</y>
-      <width>20</width>
-      <height>20</height>
     </widget>
     <widget type="xyplot" version="3.0.0">
       <name>X/Y Plot</name>
@@ -1047,7 +966,7 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
         <log_scale>false</log_scale>
         <minimum>0.0</minimum>
         <maximum>1022.0</maximum>
-        <show_grid>false</show_grid>
+        <show_grid>true</show_grid>
         <title_font>
           <font name="Default Bold" family="Liberation Sans" style="BOLD" size="14.0">
           </font>
@@ -1065,7 +984,7 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
           <log_scale>false</log_scale>
           <minimum>0.0</minimum>
           <maximum>100.0</maximum>
-          <show_grid>false</show_grid>
+          <show_grid>true</show_grid>
           <title_font>
             <font name="Default Bold" family="Liberation Sans" style="BOLD" size="14.0">
             </font>
@@ -1125,7 +1044,41 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
           <axis>0</axis>
           <trace_type>1</trace_type>
           <color>
-            <color name="MACHINE-PROTECTION" red="196" green="96" blue="140">
+            <color red="0" green="0" blue="123">
+            </color>
+          </color>
+          <line_width>1</line_width>
+          <line_style>0</line_style>
+          <point_type>0</point_type>
+          <point_size>10</point_size>
+          <visible>true</visible>
+        </trace>
+        <trace>
+          <name>High Limit</name>
+          <x_pv></x_pv>
+          <y_pv>$(acc):$(sys)_$(group)_$(num):ThreshHiScaled_r</y_pv>
+          <err_pv></err_pv>
+          <axis>0</axis>
+          <trace_type>1</trace_type>
+          <color>
+            <color name="acorn.Red" red="229" green="56" blue="35">
+            </color>
+          </color>
+          <line_width>1</line_width>
+          <line_style>0</line_style>
+          <point_type>0</point_type>
+          <point_size>10</point_size>
+          <visible>true</visible>
+        </trace>
+        <trace>
+          <name>Low Limit</name>
+          <x_pv></x_pv>
+          <y_pv>$(acc):$(sys)_$(group)_$(num):ThreshLoScaled_r</y_pv>
+          <err_pv></err_pv>
+          <axis>0</axis>
+          <trace_type>1</trace_type>
+          <color>
+            <color name="acorn.Red" red="229" green="56" blue="35">
             </color>
           </color>
           <line_width>1</line_width>
@@ -1135,6 +1088,26 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
           <visible>true</visible>
         </trace>
       </traces>
+      <marker>
+        <marker>
+          <color>
+            <color red="0" green="0" blue="255">
+            </color>
+          </color>
+          <pv_name></pv_name>
+          <interactive>true</interactive>
+          <visible>true</visible>
+        </marker>
+        <marker>
+          <color>
+            <color red="0" green="0" blue="255">
+            </color>
+          </color>
+          <pv_name></pv_name>
+          <interactive>true</interactive>
+          <visible>true</visible>
+        </marker>
+      </marker>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
@@ -1292,5 +1265,24 @@ ScriptUtil.openDisplay(widget, "analog_input_expert.bob", "REPLACE", None)]]></t
       <horizontal_alignment>1</horizontal_alignment>
       <vertical_alignment>1</vertical_alignment>
     </widget>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Expert_button</name>
+    <actions>
+      <action type="open_display">
+        <description>Open Display</description>
+        <file>analog_input_expert_mask.bob</file>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>Expert</text>
+    <x>600</x>
+    <y>1250</y>
+    <foreground_color>
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      </color>
+    </foreground_color>
+    <transparent>true</transparent>
+    <tooltip>$(actions)</tooltip>
   </widget>
 </display>
