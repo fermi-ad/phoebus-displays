@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2025-10-21 09:37:25 by kacpe-->
 <display version="2.0.0">
   <name>System History</name>
   <width>580</width>
@@ -21,7 +20,7 @@
     <width>290</width>
     <height>50</height>
     <font>
-      <font name="Header 1" family="Source Sans Pro" style="BOLD_ITALIC" size="36.0">
+      <font name="Header 1" family="Liberation Sans" style="BOLD" size="22.0">
       </font>
     </font>
     <foreground_color>
@@ -39,7 +38,7 @@
     <width>210</width>
     <height>30</height>
     <font>
-      <font name="Header 2" family="Source Sans Pro" style="BOLD_ITALIC" size="21.0">
+      <font name="Header 2" family="Liberation Sans" style="BOLD" size="18.0">
       </font>
     </font>
     <foreground_color>
@@ -126,16 +125,6 @@
       <corner_width>10</corner_width>
       <corner_height>10</corner_height>
     </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update</name>
-      <pv_name>$(acc):$(sys)_$(group)_$(num_gen):PermanentSystemHistory_r</pv_name>
-      <x>20</x>
-      <y>40</y>
-      <width>500</width>
-      <height>360</height>
-      <format>6</format>
-      <interactive>true</interactive>
-    </widget>
     <widget type="label" version="2.0.0">
       <name>Label</name>
       <text>IOC Session Events</text>
@@ -152,16 +141,26 @@
       <name>Action Button</name>
       <actions>
         <action type="write_pv">
+          <description>WritePV</description>
           <pv_name>$(pv_name)</pv_name>
           <value>1</value>
-          <description>WritePV</description>
         </action>
       </actions>
-      <pv_name>$(acc):$(sys)_$(group)_$(num_gen):ClearPermSystemHistory_s</pv_name>
+      <pv_name>$(acc):$(sys)_$(group)_$(num_gen):ClearPermHistory_s</pv_name>
       <text>Clear</text>
       <x>420</x>
       <y>410</y>
       <tooltip>$(actions)</tooltip>
     </widget>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Text Update</name>
+    <pv_name>$(acc):$(sys)_$(group)_$(num_gen):PermSystemHistory_r</pv_name>
+    <x>40</x>
+    <y>380</y>
+    <width>790</width>
+    <height>360</height>
+    <format>6</format>
+    <interactive>true</interactive>
   </widget>
 </display>
