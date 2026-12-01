@@ -5082,60 +5082,6 @@ $(pv_value)</tooltip>
       </color>
     </border_color>
   </widget>
-  <widget type="bool_button" version="2.0.0">
-    <name>Boolean Button</name>
-    <pv_name>$(dev):Start</pv_name>
-    <x>1460</x>
-    <y>40</y>
-    <width>110</width>
-    <height>20</height>
-    <off_label>Start</off_label>
-    <off_color>
-      <color name="Button_Background" red="210" green="210" blue="210">
-      </color>
-    </off_color>
-    <on_label>Start</on_label>
-    <on_color>
-      <color name="Button_Background" red="210" green="210" blue="210">
-      </color>
-    </on_color>
-    <show_led>false</show_led>
-    <background_color>
-      <color red="240" green="240" blue="240">
-      </color>
-    </background_color>
-    <actions>
-    </actions>
-    <tooltip>$(pv_value)</tooltip>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-    <mode>1</mode>
-  </widget>
-  <widget type="bool_button" version="2.0.0">
-    <name>Boolean Button_1</name>
-    <pv_name>$(dev):setRFEnable</pv_name>
-    <x>1460</x>
-    <y>60</y>
-    <width>110</width>
-    <height>20</height>
-    <off_label>RF Enable</off_label>
-    <off_color>
-      <color name="Button_Background" red="210" green="210" blue="210">
-      </color>
-    </off_color>
-    <on_label>RF Disable</on_label>
-    <on_color>
-      <color name="Button_Background" red="210" green="210" blue="210">
-      </color>
-    </on_color>
-    <show_led>false</show_led>
-    <background_color>
-      <color red="240" green="240" blue="240">
-      </color>
-    </background_color>
-    <actions>
-    </actions>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-  </widget>
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_15</name>
     <pv_name>$(dev)-12:TEMP</pv_name>
@@ -8157,54 +8103,6 @@ On/Off</text>
       </color>
     </border_color>
   </widget>
-  <widget type="bool_button" version="2.0.0">
-    <name>Boolean Button_5</name>
-    <pv_name>$(dev):Reset</pv_name>
-    <x>1460</x>
-    <y>80</y>
-    <width>110</width>
-    <height>20</height>
-    <off_label>Amplifier Reset</off_label>
-    <off_color>
-      <color name="Button_Background" red="210" green="210" blue="210">
-      </color>
-    </off_color>
-    <on_label>Amplifier Reset</on_label>
-    <on_color>
-      <color name="Button_Background" red="210" green="210" blue="210">
-      </color>
-    </on_color>
-    <show_led>false</show_led>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-    <mode>1</mode>
-    <confirm_message>Are your sure you want to reset SSA$(ssa) RF amplifier?</confirm_message>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button</name>
-    <actions execute_as_one="true">
-      <action type="write_pv">
-        <description>Safety Reset</description>
-        <pv_name>$(dev):SafetyReset</pv_name>
-        <value>1</value>
-      </action>
-      <action type="write_pv">
-        <description>Reset Enable</description>
-        <pv_name>$(dev):ResetEnable</pv_name>
-        <value>1</value>
-      </action>
-      <action type="write_pv">
-        <description>Start Enable</description>
-        <pv_name>$(dev):StartEnable</pv_name>
-        <value>1</value>
-      </action>
-    </actions>
-    <text>External Enable</text>
-    <x>1460</x>
-    <y>100</y>
-    <width>110</width>
-    <height>20</height>
-    <tooltip>$(actions)</tooltip>
-  </widget>
   <widget type="action_button" version="3.0.0">
     <name>Action Button_22</name>
     <actions>
@@ -8218,38 +8116,85 @@ On/Off</text>
       </action>
     </actions>
     <x>1460</x>
-    <y>120</y>
-    <width>110</width>
+    <y>110</y>
+    <width>80</width>
     <height>20</height>
     <tooltip>$(actions)</tooltip>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
-  <widget type="bool_button" version="2.0.0">
-    <name>Boolean Button_2</name>
-    <pv_name>$(dev):Stop</pv_name>
-    <x>1460</x>
-    <y>20</y>
-    <width>110</width>
-    <height>20</height>
-    <off_label>Stop</off_label>
-    <off_color>
-      <color name="Button_Background" red="210" green="210" blue="210">
-      </color>
-    </off_color>
-    <on_label>Stop</on_label>
-    <on_color>
-      <color name="Button_Background" red="210" green="210" blue="210">
-      </color>
-    </on_color>
-    <show_led>false</show_led>
-    <background_color>
-      <color red="240" green="240" blue="240">
-      </color>
-    </background_color>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_13</name>
     <actions>
+      <action type="write_pv">
+        <description>Stop</description>
+        <pv_name>$(dev):Stop</pv_name>
+        <value>1</value>
+      </action>
     </actions>
-    <tooltip>$(pv_value)</tooltip>
-    <border_alarm_sensitive>false</border_alarm_sensitive>
-    <mode>1</mode>
+    <x>1460</x>
+    <y>50</y>
+    <width>70</width>
+    <height>20</height>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_14</name>
+    <actions>
+      <action type="write_pv">
+        <description>Start</description>
+        <pv_name>$(dev):Start</pv_name>
+        <value>1</value>
+      </action>
+    </actions>
+    <x>1530</x>
+    <y>50</y>
+    <width>70</width>
+    <height>20</height>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_15</name>
+    <actions>
+      <action type="write_pv">
+        <description>ResetOff</description>
+        <pv_name>$(dev):ResetOff</pv_name>
+        <value>1</value>
+      </action>
+    </actions>
+    <x>1460</x>
+    <y>70</y>
+    <width>70</width>
+    <height>20</height>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_24</name>
+    <actions>
+      <action type="write_pv">
+        <description>ResetOn</description>
+        <pv_name>$(dev):ResetOn</pv_name>
+        <value>1</value>
+      </action>
+    </actions>
+    <x>1530</x>
+    <y>70</y>
+    <width>70</width>
+    <height>20</height>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_25</name>
+    <actions>
+      <action type="write_pv">
+        <description>SafetyReset</description>
+        <pv_name>$(dev):SftRst</pv_name>
+        <value>1</value>
+      </action>
+    </actions>
+    <x>1460</x>
+    <y>90</y>
+    <width>80</width>
+    <height>20</height>
+    <tooltip>$(actions)</tooltip>
   </widget>
 </display>

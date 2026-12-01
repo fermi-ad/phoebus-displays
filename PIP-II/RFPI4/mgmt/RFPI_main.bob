@@ -1156,7 +1156,7 @@
       <pv_name>$(acc):$(sys)_$(group)_$(num_gen):SysWarningMsg_r</pv_name>
       <x>112</x>
       <y>90</y>
-      <width>876</width>
+      <width>410</width>
       <height>24</height>
       <font>
         <font family="Source Sans Pro" style="REGULAR" size="12.0">
@@ -1165,6 +1165,103 @@
       <format>6</format>
       <vertical_alignment>1</vertical_alignment>
       <tooltip>$(pv_value)</tooltip>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Sys_r3_1</name>
+      <text>Kria PS:</text>
+      <x>530</x>
+      <y>90</y>
+      <width>56</width>
+      <height>24</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="12.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Sys_KriaPsErrorOut_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(num_gen):KriaPsErrorOut_r</pv_name>
+      <x>586</x>
+      <y>90</y>
+      <width>46</width>
+      <height>24</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="12.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Kria PS_ERROR_OUT (PS hardware error, judged in STEADY_RUNNING). MAJOR alarm when set.</tooltip>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Sys_KriaErrorSource_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(num_gen):KriaErrorSource_r</pv_name>
+      <x>638</x>
+      <y>90</y>
+      <width>150</width>
+      <height>24</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="12.0">
+        </font>
+      </font>
+      <format>6</format>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Source of PS_ERROR_OUT: PMU_GLOBAL.ERROR_STATUS read over JTAG by rfpi-mgmtd ($(pv_value))</tooltip>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Sys_KriaPsErrorStatus_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(num_gen):KriaPsErrorStatus_r</pv_name>
+      <x>792</x>
+      <y>90</y>
+      <width>40</width>
+      <height>24</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="12.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Kria PS_ERROR_STATUS (set only by the Kria PMU ROM / firmware, e.g. secure lockdown). MINOR alarm when set.</tooltip>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Sys_r3_2</name>
+      <text>telem:</text>
+      <x>836</x>
+      <y>90</y>
+      <width>40</width>
+      <height>24</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="12.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Sys_TelemetryMaxCycle_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(num_gen):TelemetryMaxCycle_r</pv_name>
+      <x>876</x>
+      <y>90</y>
+      <width>56</width>
+      <height>24</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="12.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Longest telemetry cycle of rfpi-mgmtd since its start (period 200 ms; MAJOR above 750 ms)</tooltip>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Sys_TelemetryOverruns_update</name>
+      <pv_name>$(acc):$(sys)_$(group)_$(num_gen):TelemetryOverruns_r</pv_name>
+      <x>936</x>
+      <y>90</y>
+      <width>52</width>
+      <height>24</height>
+      <font>
+        <font family="Source Sans Pro" style="REGULAR" size="12.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <tooltip>Telemetry cycles longer than the 200 ms period since the daemon start</tooltip>
     </widget>
   </widget>
 </display>
