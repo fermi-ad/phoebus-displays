@@ -66,7 +66,7 @@
     <pv>
       <display_name>Output Forward Power</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-0:OPFwd</name>
+      <name>$(dev)-0:OPFwd</name>
       <axis>0</axis>
       <color>
         <red>255</red>
@@ -91,7 +91,7 @@
     <pv>
       <display_name>Output Reflected Power</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-0:OPRef</name>
+      <name>$(dev)-0:OPRef</name>
       <axis>1</axis>
       <color>
         <red>0</red>
@@ -116,7 +116,7 @@
     <pv>
       <display_name>Input Forward Power</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-0:IPFwd</name>
+      <name>$(dev)-0:IPFwd</name>
       <axis>0</axis>
       <color>
         <red>128</red>
@@ -141,7 +141,7 @@
     <pv>
       <display_name>Input Reflected Power</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-0:IPRef</name>
+      <name>$(dev)-0:IPRef</name>
       <axis>1</axis>
       <color>
         <red>0</red>
