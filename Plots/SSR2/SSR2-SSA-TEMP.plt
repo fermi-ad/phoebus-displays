@@ -48,7 +48,7 @@
     <pv>
       <display_name>PSU 1</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-01:TEMP</name>
+      <name>$(dev)-01:TEMP</name>
       <axis>0</axis>
       <color>
         <red>255</red>
@@ -78,7 +78,7 @@
     <pv>
       <display_name>PSU 2</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-02:TEMP</name>
+      <name>$(dev)-02:TEMP</name>
       <axis>0</axis>
       <color>
         <red>0</red>
@@ -108,7 +108,7 @@
     <pv>
       <display_name>PSU 3</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-03:TEMP</name>
+      <name>$(dev)-03:TEMP</name>
       <axis>0</axis>
       <color>
         <red>255</red>
@@ -138,7 +138,7 @@
     <pv>
       <display_name>PSU 4</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-04:TEMP</name>
+      <name>$(dev)-04:TEMP</name>
       <axis>0</axis>
       <color>
         <red>0</red>
@@ -168,7 +168,7 @@
     <pv>
       <display_name>PSU 5</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-05:TEMP</name>
+      <name>$(dev)-05:TEMP</name>
       <axis>0</axis>
       <color>
         <red>127</red>
@@ -198,7 +198,7 @@
     <pv>
       <display_name>PSU 6</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-06:TEMP</name>
+      <name>$(dev)-06:TEMP</name>
       <axis>0</axis>
       <color>
         <red>255</red>
@@ -228,7 +228,7 @@
     <pv>
       <display_name>PSU 7</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-07:TEMP</name>
+      <name>$(dev)-07:TEMP</name>
       <axis>0</axis>
       <color>
         <red>0</red>
@@ -258,7 +258,7 @@
     <pv>
       <display_name>PSU 8</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-08:TEMP</name>
+      <name>$(dev)-08:TEMP</name>
       <axis>0</axis>
       <color>
         <red>255</red>

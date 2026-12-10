@@ -48,7 +48,7 @@
     <pv>
       <display_name>PSU 1</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-1:ID</name>
+      <name>$(dev)-1:ID</name>
       <axis>0</axis>
       <color>
         <red>255</red>
@@ -65,20 +65,15 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
       <display_name>PSU 2</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-2:ID</name>
+      <name>$(dev)-2:ID</name>
       <axis>0</axis>
       <color>
         <red>0</red>
@@ -95,20 +90,15 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
       <display_name>PSU 3</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-3:ID</name>
+      <name>$(dev)-3:ID</name>
       <axis>0</axis>
       <color>
         <red>255</red>
@@ -125,20 +115,15 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
       <display_name>PSU 4</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-4:ID</name>
+      <name>$(dev)-4:ID</name>
       <axis>0</axis>
       <color>
         <red>0</red>
@@ -155,20 +140,15 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
       <display_name>PSU 5</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-5:ID</name>
+      <name>$(dev)-5:ID</name>
       <axis>0</axis>
       <color>
         <red>127</red>
@@ -185,20 +165,15 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
       <display_name>PSU 6</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-6:ID</name>
+      <name>$(dev)-6:ID</name>
       <axis>0</axis>
       <color>
         <red>255</red>
@@ -215,20 +190,15 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
       <display_name>PSU 7</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-7:ID</name>
+      <name>$(dev)-7:ID</name>
       <axis>0</axis>
       <color>
         <red>0</red>
@@ -245,20 +215,15 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
       <display_name>PSU 8</display_name>
       <visible>true</visible>
-      <name>$(dev)$(ssa)-8:ID</name>
+      <name>$(dev)-8:ID</name>
       <axis>0</axis>
       <color>
         <red>255</red>
@@ -275,14 +240,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
   </pvlist>
