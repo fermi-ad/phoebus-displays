@@ -4,7 +4,7 @@
   <x>520</x>
   <y>335</y>
   <width>370</width>
-  <height>275</height>
+  <height>295</height>
   <grid_step_x>5</grid_step_x>
   <grid_step_y>5</grid_step_y>
   <widget type="polyline" version="2.0.0">
@@ -156,7 +156,7 @@
       </action>
     </actions>
     <text>Reset</text>
-    <y>250</y>
+    <y>270</y>
     <width>180</width>
     <height>25</height>
     <font>
@@ -897,12 +897,60 @@
     </actions>
     <text>Open RFPI Expert</text>
     <x>190</x>
-    <y>245</y>
+    <y>265</y>
     <width>180</width>
     <font>
       <font name="Default Bold" family="Liberation Sans" style="BOLD" size="14.0">
       </font>
     </font>
     <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="multi_state_led" version="2.0.0">
+    <name>PersonelSafety_LED_1</name>
+    <pv_name>$(P)RFPI_KRIA_SSA_C$(cav):Status_r</pv_name>
+    <y>250</y>
+    <square>true</square>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+    <states>
+      <state>
+        <value>0</value>
+        <label>1</label>
+        <color>
+          <color name="ON" red="70" green="255" blue="70">
+          </color>
+        </color>
+      </state>
+      <state>
+        <value>1</value>
+        <label>0</label>
+        <color>
+          <color name="MAJOR" red="255" green="0" blue="0">
+          </color>
+        </color>
+      </state>
+      <state>
+        <value>2</value>
+        <label>2</label>
+        <color>
+          <color name="WARNING" red="252" green="242" blue="17">
+          </color>
+        </color>
+      </state>
+    </states>
+    <fallback_label>3</fallback_label>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_116</name>
+    <text> SSA Ready</text>
+    <x>20</x>
+    <y>250</y>
+    <width>160</width>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+    <border_width>1</border_width>
   </widget>
 </display>
