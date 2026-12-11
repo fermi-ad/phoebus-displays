@@ -29,14 +29,31 @@
       <name>Radiation [mrem]</name>
       <use_axis_name>true</use_axis_name>
       <use_trace_names>false</use_trace_names>
-      <right>false</right>
+      <right>true</right>
       <color>
         <red>255</red>
         <green>0</green>
         <blue>0</blue>
       </color>
-      <min>-0.71</min>
-      <max>0.38</max>
+      <min>-0.264</min>
+      <max>0.312</max>
+      <grid>false</grid>
+      <autoscale>false</autoscale>
+      <log_scale>false</log_scale>
+    </axis>
+    <axis>
+      <visible>true</visible>
+      <name>FWD/REV Power [W]</name>
+      <use_axis_name>true</use_axis_name>
+      <use_trace_names>false</use_trace_names>
+      <right>false</right>
+      <color>
+        <red>0</red>
+        <green>255</green>
+        <blue>0</blue>
+      </color>
+      <min>-4.9E-6</min>
+      <max>5.5E-6</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -52,8 +69,8 @@
         <green>0</green>
         <blue>0</blue>
       </color>
-      <min>-7.5E-4</min>
-      <max>8.200000000000001E-4</max>
+      <min>2.287E-4</min>
+      <max>3.137E-4</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -69,31 +86,14 @@
         <green>0</green>
         <blue>255</blue>
       </color>
-      <min>-1.8899999999999999E-4</min>
-      <max>4.96E-4</max>
+      <min>1.0949999999999999E-4</min>
+      <max>1.467E-4</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
     </axis>
     <axis>
-      <visible>true</visible>
-      <name>FWD/REV Power [W]</name>
-      <use_axis_name>true</use_axis_name>
-      <use_trace_names>false</use_trace_names>
-      <right>true</right>
-      <color>
-        <red>0</red>
-        <green>255</green>
-        <blue>0</blue>
-      </color>
-      <min>4109.0</min>
-      <max>4348.0</max>
-      <grid>false</grid>
-      <autoscale>false</autoscale>
-      <log_scale>false</log_scale>
-    </axis>
-    <axis>
-      <visible>true</visible>
+      <visible>false</visible>
       <name>Transmitted Power [mW]</name>
       <use_axis_name>true</use_axis_name>
       <use_trace_names>false</use_trace_names>
@@ -103,8 +103,8 @@
         <green>0</green>
         <blue>255</blue>
       </color>
-      <min>2.9000000000000003E-7</min>
-      <max>9.89E-6</max>
+      <min>0.0</min>
+      <max>3.1900000000000004E-7</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -117,7 +117,7 @@
       <display_name>Gradient_CAV1</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0110:GACTMEAN</name>
-      <axis>1</axis>
+      <axis>2</axis>
       <color>
         <red>255</red>
         <green>0</green>
@@ -142,7 +142,7 @@
       <display_name>Voltage_CAV1</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0110:AACTMEAN</name>
-      <axis>2</axis>
+      <axis>3</axis>
       <color>
         <red>0</red>
         <green>0</green>
@@ -164,10 +164,10 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pf_CAV1 [W]</display_name>
+      <display_name>FWD_PWR_CAV1</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0110:FWD:PWRMEAN</name>
-      <axis>3</axis>
+      <axis>1</axis>
       <color>
         <red>0</red>
         <green>255</green>
@@ -189,10 +189,10 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pr_CAV1 [W]</display_name>
+      <display_name>REV_PWR_CAV1</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0110:REV:PWRMEAN</name>
-      <axis>3</axis>
+      <axis>1</axis>
       <color>
         <red>127</red>
         <green>0</green>
@@ -214,8 +214,8 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pt_CAV1 [mW]</display_name>
-      <visible>true</visible>
+      <display_name>TRANS_PWR_CAV1</display_name>
+      <visible>false</visible>
       <name>SSR2:TEST:0110:CAV:PWRMEAN</name>
       <axis>4</axis>
       <color>
@@ -294,9 +294,9 @@
       <name>PIP2IT:ppSSR2_HPRF_RD3180:Rad</name>
       <axis>0</axis>
       <color>
-        <red>255</red>
-        <green>0</green>
-        <blue>127</blue>
+        <red>127</red>
+        <green>255</green>
+        <blue>0</blue>
       </color>
       <trace_type>AREA</trace_type>
       <linewidth>1</linewidth>
@@ -320,8 +320,8 @@
       <axis>0</axis>
       <color>
         <red>0</red>
-        <green>255</green>
-        <blue>127</blue>
+        <green>0</green>
+        <blue>0</blue>
       </color>
       <trace_type>AREA</trace_type>
       <linewidth>1</linewidth>
@@ -344,7 +344,7 @@
       <name>PIP2IT:ppSSR2_HPRF_RD3178:Rad</name>
       <axis>0</axis>
       <color>
-        <red>127</red>
+        <red>255</red>
         <green>0</green>
         <blue>255</blue>
       </color>
@@ -370,7 +370,7 @@
       <axis>0</axis>
       <color>
         <red>255</red>
-        <green>255</green>
+        <green>127</green>
         <blue>0</blue>
       </color>
       <trace_type>AREA</trace_type>
@@ -395,8 +395,8 @@
       <axis>0</axis>
       <color>
         <red>0</red>
-        <green>255</green>
-        <blue>255</blue>
+        <green>128</green>
+        <blue>0</blue>
       </color>
       <trace_type>AREA</trace_type>
       <linewidth>1</linewidth>

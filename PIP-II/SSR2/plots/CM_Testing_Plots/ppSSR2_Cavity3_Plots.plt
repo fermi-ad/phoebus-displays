@@ -29,14 +29,31 @@
       <name>Radiation [mrem]</name>
       <use_axis_name>true</use_axis_name>
       <use_trace_names>false</use_trace_names>
-      <right>false</right>
+      <right>true</right>
       <color>
         <red>255</red>
         <green>0</green>
         <blue>0</blue>
       </color>
-      <min>-10.8</min>
-      <max>1.2000000000000002</max>
+      <min>-0.264</min>
+      <max>0.312</max>
+      <grid>false</grid>
+      <autoscale>false</autoscale>
+      <log_scale>false</log_scale>
+    </axis>
+    <axis>
+      <visible>true</visible>
+      <name>FWD/REV Power [W]</name>
+      <use_axis_name>true</use_axis_name>
+      <use_trace_names>false</use_trace_names>
+      <right>false</right>
+      <color>
+        <red>0</red>
+        <green>255</green>
+        <blue>0</blue>
+      </color>
+      <min>-4.17E-6</min>
+      <max>4.61E-6</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -52,8 +69,8 @@
         <green>0</green>
         <blue>0</blue>
       </color>
-      <min>3.9399999999999995E-5</min>
-      <max>8.609999999999999E-5</max>
+      <min>1.63E-5</min>
+      <max>5.51E-5</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -69,31 +86,14 @@
         <green>0</green>
         <blue>255</blue>
       </color>
-      <min>2.13E-5</min>
-      <max>4.18E-5</max>
+      <min>1.14E-5</min>
+      <max>2.84E-5</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
     </axis>
     <axis>
-      <visible>true</visible>
-      <name>FWD/REV Power [W]</name>
-      <use_axis_name>true</use_axis_name>
-      <use_trace_names>false</use_trace_names>
-      <right>true</right>
-      <color>
-        <red>0</red>
-        <green>255</green>
-        <blue>0</blue>
-      </color>
-      <min>-5.0999999999999995E-6</min>
-      <max>2.76E-5</max>
-      <grid>false</grid>
-      <autoscale>false</autoscale>
-      <log_scale>false</log_scale>
-    </axis>
-    <axis>
-      <visible>true</visible>
+      <visible>false</visible>
       <name>Transmitted Power [mW]</name>
       <use_axis_name>true</use_axis_name>
       <use_trace_names>false</use_trace_names>
@@ -103,8 +103,8 @@
         <green>0</green>
         <blue>255</blue>
       </color>
-      <min>5.2200000000000004E-8</min>
-      <max>1.279E-7</max>
+      <min>0.0</min>
+      <max>3.1900000000000004E-7</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -117,7 +117,7 @@
       <display_name>Gradient_CAV3</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0130:GACTMEAN</name>
-      <axis>1</axis>
+      <axis>2</axis>
       <color>
         <red>255</red>
         <green>0</green>
@@ -142,7 +142,7 @@
       <display_name>Voltage_CAV3</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0130:AACTMEAN</name>
-      <axis>2</axis>
+      <axis>3</axis>
       <color>
         <red>0</red>
         <green>0</green>
@@ -164,10 +164,10 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pf_CAV3 [W]</display_name>
+      <display_name>FWD_PWR_CAV3</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0130:FWD:PWRMEAN</name>
-      <axis>3</axis>
+      <axis>1</axis>
       <color>
         <red>0</red>
         <green>255</green>
@@ -189,10 +189,10 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pr_CAV3 [W]</display_name>
+      <display_name>REV_PWR_CAV3</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0130:REV:PWRMEAN</name>
-      <axis>3</axis>
+      <axis>1</axis>
       <color>
         <red>127</red>
         <green>0</green>
@@ -214,8 +214,8 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pt_CAV3 [mW]</display_name>
-      <visible>true</visible>
+      <display_name>TRANS_PWR_CAV3</display_name>
+      <visible>false</visible>
       <name>SSR2:TEST:0130:CAV:PWRMEAN</name>
       <axis>4</axis>
       <color>
@@ -257,6 +257,11 @@
       <period>0.0</period>
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
+      <archive>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
+        <key>1</key>
+      </archive>
     </pv>
     <pv>
       <display_name>FOX_CAV1</display_name>
@@ -277,6 +282,11 @@
       <period>0.0</period>
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
+      <archive>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
+        <key>1</key>
+      </archive>
     </pv>
     <pv>
       <display_name>FOX_CAV2</display_name>
@@ -284,67 +294,7 @@
       <name>PIP2IT:ppSSR2_HPRF_RD3180:Rad</name>
       <axis>0</axis>
       <color>
-        <red>255</red>
-        <green>0</green>
-        <blue>127</blue>
-      </color>
-      <trace_type>AREA</trace_type>
-      <linewidth>1</linewidth>
-      <line_style>SOLID</line_style>
-      <point_type>NONE</point_type>
-      <point_size>1</point_size>
-      <waveform_index>0</waveform_index>
-      <period>0.0</period>
-      <ring_size>5000</ring_size>
-      <request>OPTIMIZED</request>
-    </pv>
-    <pv>
-      <display_name>FOX_CAV3</display_name>
-      <visible>true</visible>
-      <name>PIP2IT:ppSSR2_HPRF_RD3181:Rad</name>
-      <axis>0</axis>
-      <color>
-        <red>0</red>
-        <green>255</green>
-        <blue>127</blue>
-      </color>
-      <trace_type>AREA</trace_type>
-      <linewidth>1</linewidth>
-      <line_style>SOLID</line_style>
-      <point_type>NONE</point_type>
-      <point_size>1</point_size>
-      <waveform_index>0</waveform_index>
-      <period>0.0</period>
-      <ring_size>5000</ring_size>
-      <request>OPTIMIZED</request>
-    </pv>
-    <pv>
-      <display_name>FOX_CAV4</display_name>
-      <visible>true</visible>
-      <name>PIP2IT:ppSSR2_HPRF_RD3178:Rad</name>
-      <axis>0</axis>
-      <color>
         <red>127</red>
-        <green>0</green>
-        <blue>255</blue>
-      </color>
-      <trace_type>AREA</trace_type>
-      <linewidth>1</linewidth>
-      <line_style>SOLID</line_style>
-      <point_type>NONE</point_type>
-      <point_size>1</point_size>
-      <waveform_index>0</waveform_index>
-      <period>0.0</period>
-      <ring_size>5000</ring_size>
-      <request>OPTIMIZED</request>
-    </pv>
-    <pv>
-      <display_name>FOX_CAV5</display_name>
-      <visible>true</visible>
-      <name>PIP2IT:ppSSR2_HPRF_RD3179:Rad</name>
-      <axis>0</axis>
-      <color>
-        <red>255</red>
         <green>255</green>
         <blue>0</blue>
       </color>
@@ -357,15 +307,45 @@
       <period>0.0</period>
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
+      <archive>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
+        <key>1</key>
+      </archive>
     </pv>
     <pv>
-      <display_name>FOX_South</display_name>
+      <display_name>FOX_CAV3</display_name>
       <visible>true</visible>
-      <name>PIP2IT:ppSSR2_HPRF_RD3185:Rad</name>
+      <name>PIP2IT:ppSSR2_HPRF_RD3181:Rad</name>
       <axis>0</axis>
       <color>
         <red>0</red>
-        <green>255</green>
+        <green>0</green>
+        <blue>0</blue>
+      </color>
+      <trace_type>AREA</trace_type>
+      <linewidth>1</linewidth>
+      <line_style>SOLID</line_style>
+      <point_type>NONE</point_type>
+      <point_size>1</point_size>
+      <waveform_index>0</waveform_index>
+      <period>0.0</period>
+      <ring_size>5000</ring_size>
+      <request>OPTIMIZED</request>
+      <archive>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
+        <key>1</key>
+      </archive>
+    </pv>
+    <pv>
+      <display_name>FOX_CAV4</display_name>
+      <visible>true</visible>
+      <name>PIP2IT:ppSSR2_HPRF_RD3178:Rad</name>
+      <axis>0</axis>
+      <color>
+        <red>255</red>
+        <green>0</green>
         <blue>255</blue>
       </color>
       <trace_type>AREA</trace_type>
@@ -377,6 +357,61 @@
       <period>0.0</period>
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
+      <archive>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
+        <key>1</key>
+      </archive>
+    </pv>
+    <pv>
+      <display_name>FOX_CAV5</display_name>
+      <visible>true</visible>
+      <name>PIP2IT:ppSSR2_HPRF_RD3179:Rad</name>
+      <axis>0</axis>
+      <color>
+        <red>255</red>
+        <green>127</green>
+        <blue>0</blue>
+      </color>
+      <trace_type>AREA</trace_type>
+      <linewidth>1</linewidth>
+      <line_style>SOLID</line_style>
+      <point_type>NONE</point_type>
+      <point_size>1</point_size>
+      <waveform_index>0</waveform_index>
+      <period>0.0</period>
+      <ring_size>5000</ring_size>
+      <request>OPTIMIZED</request>
+      <archive>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
+        <key>1</key>
+      </archive>
+    </pv>
+    <pv>
+      <display_name>FOX_South</display_name>
+      <visible>true</visible>
+      <name>PIP2IT:ppSSR2_HPRF_RD3185:Rad</name>
+      <axis>0</axis>
+      <color>
+        <red>0</red>
+        <green>128</green>
+        <blue>0</blue>
+      </color>
+      <trace_type>AREA</trace_type>
+      <linewidth>1</linewidth>
+      <line_style>SOLID</line_style>
+      <point_type>NONE</point_type>
+      <point_size>1</point_size>
+      <waveform_index>0</waveform_index>
+      <period>0.0</period>
+      <ring_size>5000</ring_size>
+      <request>OPTIMIZED</request>
+      <archive>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
+        <key>1</key>
+      </archive>
     </pv>
   </pvlist>
 </databrowser>

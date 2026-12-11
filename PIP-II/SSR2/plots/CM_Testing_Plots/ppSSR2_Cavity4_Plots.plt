@@ -5,9 +5,9 @@
   <show_toolbar>true</show_toolbar>
   <update_period>3.0</update_period>
   <scroll_step>1</scroll_step>
-  <scroll>false</scroll>
-  <start>2026-12-01 13:30:00.000</start>
-  <end>2026-12-01 18:30:00.000</end>
+  <scroll>true</scroll>
+  <start>-30 minutes</start>
+  <end>now</end>
   <archive_rescale>STAGGER</archive_rescale>
   <foreground>
     <red>0</red>
@@ -35,8 +35,8 @@
         <green>0</green>
         <blue>0</blue>
       </color>
-      <min>0.0</min>
-      <max>50.0</max>
+      <min>-0.264</min>
+      <max>0.312</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -52,8 +52,8 @@
         <green>255</green>
         <blue>0</blue>
       </color>
-      <min>0.0</min>
-      <max>5000.0</max>
+      <min>-3.14E-6</min>
+      <max>3.8400000000000005E-6</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -69,14 +69,14 @@
         <green>0</green>
         <blue>0</blue>
       </color>
-      <min>0.0</min>
-      <max>11.0</max>
+      <min>1.4529999999999998E-4</min>
+      <max>1.8889999999999998E-4</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
     </axis>
     <axis>
-      <visible>false</visible>
+      <visible>true</visible>
       <name>Cavity Voltage [MV]</name>
       <use_axis_name>true</use_axis_name>
       <use_trace_names>false</use_trace_names>
@@ -86,8 +86,8 @@
         <green>0</green>
         <blue>255</blue>
       </color>
-      <min>-5.800000000000001</min>
-      <max>15.600000000000001</max>
+      <min>6.84E-5</min>
+      <max>8.75E-5</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -103,7 +103,7 @@
         <green>0</green>
         <blue>255</blue>
       </color>
-      <min>8.0E-8</min>
+      <min>0.0</min>
       <max>3.1900000000000004E-7</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
@@ -140,7 +140,7 @@
     </pv>
     <pv>
       <display_name>Voltage_CAV4</display_name>
-      <visible>false</visible>
+      <visible>true</visible>
       <name>SSR2:TEST:0140:AACTMEAN</name>
       <axis>3</axis>
       <color>
@@ -164,7 +164,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pfwd_CAV4 [W]</display_name>
+      <display_name>FWD_PWR_CAV4</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0140:FWD:PWRMEAN</name>
       <axis>1</axis>
@@ -189,7 +189,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Prev_CAV4 [W]</display_name>
+      <display_name>REV_PWR_CAV4</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0140:REV:PWRMEAN</name>
       <axis>1</axis>
@@ -214,7 +214,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pt_CAV4 [mW]</display_name>
+      <display_name>TRANS_PWR_CAV4</display_name>
       <visible>false</visible>
       <name>SSR2:TEST:0140:CAV:PWRMEAN</name>
       <axis>4</axis>
@@ -395,8 +395,8 @@
       <axis>0</axis>
       <color>
         <red>0</red>
-        <green>255</green>
-        <blue>255</blue>
+        <green>128</green>
+        <blue>0</blue>
       </color>
       <trace_type>AREA</trace_type>
       <linewidth>1</linewidth>

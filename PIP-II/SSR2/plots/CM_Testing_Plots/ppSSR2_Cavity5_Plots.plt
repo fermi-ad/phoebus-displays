@@ -35,8 +35,8 @@
         <green>0</green>
         <blue>0</blue>
       </color>
-      <min>-0.486</min>
-      <max>0.378</max>
+      <min>-0.264</min>
+      <max>0.312</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -52,8 +52,8 @@
         <green>255</green>
         <blue>0</blue>
       </color>
-      <min>-1.82E-5</min>
-      <max>2.3E-5</max>
+      <min>-1.61E-5</min>
+      <max>1.53E-5</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -69,8 +69,8 @@
         <green>0</green>
         <blue>0</blue>
       </color>
-      <min>7.93E-5</min>
-      <max>1.2969999999999998E-4</max>
+      <min>1.7329999999999998E-4</min>
+      <max>2.053E-4</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -86,8 +86,8 @@
         <green>0</green>
         <blue>255</blue>
       </color>
-      <min>4.02E-5</min>
-      <max>6.23E-5</max>
+      <min>7.939999999999999E-5</min>
+      <max>9.34E-5</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
       <log_scale>false</log_scale>
@@ -103,7 +103,7 @@
         <green>0</green>
         <blue>255</blue>
       </color>
-      <min>8.0E-8</min>
+      <min>0.0</min>
       <max>3.1900000000000004E-7</max>
       <grid>false</grid>
       <autoscale>false</autoscale>
@@ -164,7 +164,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pfwd_CAV5 [W]</display_name>
+      <display_name>FWD_PWR_CAV5</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0150:FWD:PWRMEAN</name>
       <axis>1</axis>
@@ -189,7 +189,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Prev_CAV5 [W]</display_name>
+      <display_name>REV_PWR_CAV5</display_name>
       <visible>true</visible>
       <name>SSR2:TEST:0150:REV:PWRMEAN</name>
       <axis>1</axis>
@@ -214,7 +214,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>Pt_CAV5 [mW]</display_name>
+      <display_name>TRANS_PWR_CAV5</display_name>
       <visible>false</visible>
       <name>SSR2:TEST:0150:CAV:PWRMEAN</name>
       <axis>4</axis>
@@ -395,8 +395,8 @@
       <axis>0</axis>
       <color>
         <red>0</red>
-        <green>255</green>
-        <blue>255</blue>
+        <green>128</green>
+        <blue>0</blue>
       </color>
       <trace_type>AREA</trace_type>
       <linewidth>1</linewidth>
