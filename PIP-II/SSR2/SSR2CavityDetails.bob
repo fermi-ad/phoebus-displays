@@ -4,8 +4,9 @@
   <macros>
     <llrf>SSR2:TEST:01$(cav)0:</llrf>
   </macros>
-  <width>580</width>
-  <height>510</height>
+  <x>2</x>
+  <width>1110</width>
+  <height>805</height>
   <background_color>
     <color name="cryo.PrimaryBackground" red="217" green="217" blue="217">
     </color>
@@ -25,7 +26,7 @@
     <text>PIP2IT ppSSR2 Cavity $(cav)</text>
     <x>2</x>
     <y>2</y>
-    <width>570</width>
+    <width>1108</width>
     <height>40</height>
     <font>
       <font family="Liberation Sans" style="BOLD" size="22.0">
@@ -379,7 +380,7 @@
   <widget type="textupdate" version="2.0.0">
     <name>Text Update_5</name>
     <pv_name>sys://time</pv_name>
-    <x>425</x>
+    <x>960</x>
     <y>10</y>
     <width>140</width>
     <font>
@@ -1328,11 +1329,631 @@
       </border_color>
     </widget>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>Embedded Display</name>
+  <widget type="databrowser" version="2.0.0">
+    <name>Data Browser</name>
     <file>../../Plots/SSR2/SSR2CavityPlots.plt</file>
-    <y>505</y>
-    <width>640</width>
-    <height>175</height>
+    <x>2</x>
+    <y>500</y>
+    <width>1100</width>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Group</name>
+    <x>595</x>
+    <y>50</y>
+    <width>180</width>
+    <height>250</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="label" version="2.0.0">
+      <name>Label_99</name>
+      <text>RFPI Permits</text>
+      <width>180</width>
+      <height>30</height>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <background_color>
+        <color name="Grid" red="128" green="128" blue="128">
+        </color>
+      </background_color>
+      <transparent>false</transparent>
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>FieldEmission_LED</name>
+      <pv_name>$(P)RFPI_KRIA_FEP_C$(cav):Status_r</pv_name>
+      <y>30</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>Temperature1_LED</name>
+      <pv_name>$(P)RFPI_KRIA_TEMP0_C$(cav):Status_r</pv_name>
+      <y>50</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_86</name>
+      <text> FEP</text>
+      <x>20</x>
+      <y>30</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>Temperature2_LED</name>
+      <pv_name>$(P)RFPI_KRIA_TEMP1_C$(cav):Status_r</pv_name>
+      <y>70</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>HVCouplerBiasVolt_LED</name>
+      <pv_name>$(P)RFPI_KRIA_HVVOLT_C$(cav):Status_r</pv_name>
+      <y>90</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>HVCouplerBiasCurr_LED</name>
+      <pv_name>$(P)RFPI_KRIA_HVCURR_C$(cav):Status_r</pv_name>
+      <y>110</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>PersonelSafety_LED</name>
+      <pv_name>$(P)RFPI_KRIA_PSP_C$(cav):Status_r</pv_name>
+      <y>230</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>CouplerAirflow_LED</name>
+      <pv_name>$(P)RFPI_KRIA_CAS_C$(cav):Status_r</pv_name>
+      <y>130</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>CouplerAirflow_LED_1</name>
+      <pv_name>$(P)RFPI_KRIA_CVP_C$(cav):Status_r</pv_name>
+      <y>150</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_87</name>
+      <text> TP$(cav)72</text>
+      <x>20</x>
+      <y>50</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_89</name>
+      <text> TP$(cav)73</text>
+      <x>20</x>
+      <y>70</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_90</name>
+      <text> Coupler Bias Voltage</text>
+      <x>20</x>
+      <y>90</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_91</name>
+      <text> Coupler Bias Current</text>
+      <x>20</x>
+      <y>110</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_92</name>
+      <text> Coupler Airflow</text>
+      <x>20</x>
+      <y>130</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_93</name>
+      <text> Coupler Vacuum</text>
+      <x>20</x>
+      <y>150</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_94</name>
+      <text> LLRF Fwd. Power</text>
+      <x>20</x>
+      <y>170</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>LLRFForwardPower_LED</name>
+      <pv_name>=bitAND(`$(P)RFPI_KRIA_$(num):InterlockMask_s`,($(CC_CAV)==1?32:128))==0 ? 2 : (bitAND(`$(P)RFPI_KRIA_$(num):InterlockTrig_r`,($(CC_CAV)==1?32:128))!=0 ? 1 : 0)</pv_name>
+      <y>170</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_95</name>
+      <text> LLRF Ref. Power</text>
+      <x>20</x>
+      <y>190</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>LLRFReflectedPower_LED_1</name>
+      <pv_name>=bitAND(`$(P)RFPI_KRIA_$(num):InterlockMask_s`,($(CC_CAV)==1?64:256))==0 ? 2 : (bitAND(`$(P)RFPI_KRIA_$(num):InterlockTrig_r`,($(CC_CAV)==1?64:256))!=0 ? 1 : 0)</pv_name>
+      <y>190</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="multi_state_led" version="2.0.0">
+      <name>LLRFQuench_LED</name>
+      <pv_name>=bitAND(`$(P)RFPI_KRIA_$(num):InterlockMask_s`,($(CC_CAV)==1?2048:4096))==0 ? 2 : (bitAND(`$(P)RFPI_KRIA_$(num):InterlockTrig_r`,($(CC_CAV)==1?2048:4096))!=0 ? 1 : 0)</pv_name>
+      <y>210</y>
+      <square>true</square>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+      <states>
+        <state>
+          <value>0</value>
+          <label>1</label>
+          <color>
+            <color name="ON" red="70" green="255" blue="70">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>1</value>
+          <label>0</label>
+          <color>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </color>
+        </state>
+        <state>
+          <value>2</value>
+          <label>2</label>
+          <color>
+            <color name="WARNING" red="252" green="242" blue="17">
+            </color>
+          </color>
+        </state>
+      </states>
+      <fallback_label>3</fallback_label>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_96</name>
+      <text> Quench</text>
+      <x>20</x>
+      <y>210</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_97</name>
+      <text> Personnel Safety</text>
+      <x>20</x>
+      <y>230</y>
+      <width>160</width>
+      <font>
+        <font family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <vertical_alignment>1</vertical_alignment>
+      <wrap_words>false</wrap_words>
+      <border_width>1</border_width>
+    </widget>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Reset_button</name>
+    <actions execute_as_one="true">
+      <action type="write_pv">
+        <description>CAS</description>
+        <pv_name>$(P)RFPI_KRIA_CAS_C$(cav):Reset_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>FEP</description>
+        <pv_name>$(P)RFPI_KRIA_FEP_C$(cav):Rst_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>SSA</description>
+        <pv_name>$(P)RFPI_KRIA_SSA_C$(cav):Reset_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>PSP</description>
+        <pv_name>$(P)RFPI_KRIA_PSP_C$(cav):Reset_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>CVP</description>
+        <pv_name>$(P)RFPI_KRIA_CVP_C$(cav):Reset_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>TEMP1</description>
+        <pv_name>$(P)RFPI_KRIA_TEMP1_C$(cav):Rst_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>TEMP0</description>
+        <pv_name>$(P)RFPI_KRIA_TEMP0_C$(cav):Rst_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>HVVOLT</description>
+        <pv_name>$(P)RFPI_KRIA_HVVOLT_C$(cav):Rst_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>HVCURR</description>
+        <pv_name>$(P)RFPI_KRIA_HVCURR_C$(cav):Rst_s</pv_name>
+        <value>1</value>
+      </action>
+      <action type="write_pv">
+        <description>LLRF</description>
+        <pv_name>$(P)RFPI_KRIA_$(num):InterlockReset_s</pv_name>
+        <value>0</value>
+      </action>
+    </actions>
+    <text>Reset</text>
+    <x>595</x>
+    <y>300</y>
+    <width>180</width>
+    <height>25</height>
+    <font>
+      <font name="Default Bold" family="Liberation Sans" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <tooltip>$(actions)</tooltip>
   </widget>
 </display>
