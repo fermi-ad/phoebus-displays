@@ -116,7 +116,7 @@
     <pv>
       <display_name>Gradient_CAV$(cav)</display_name>
       <visible>true</visible>
-      <name>SSR2:TEST:0110:GACTMEAN</name>
+      <name>SSR2:TEST:01$(cav)0:GACTMEAN</name>
       <axis>1</axis>
       <color>
         <red>255</red>
@@ -141,7 +141,7 @@
     <pv>
       <display_name>Voltage_CAV$(cav)</display_name>
       <visible>true</visible>
-      <name>SSR2:TEST:0110:AACTMEAN</name>
+      <name>SSR2:TEST:01$(cav)0:AACTMEAN</name>
       <axis>2</axis>
       <color>
         <red>0</red>
