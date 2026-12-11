@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <databrowser>
-  <title>Cavity 1 Parameters</title>
+  <title>Cavity $(cav) Parameters</title>
   <show_legend>true</show_legend>
   <show_toolbar>true</show_toolbar>
   <update_period>3.0</update_period>
@@ -15,9 +15,9 @@
     <blue>0</blue>
   </foreground>
   <background>
-    <red>255</red>
-    <green>255</green>
-    <blue>255</blue>
+    <red>204</red>
+    <green>204</green>
+    <blue>204</blue>
   </background>
   <title_font>Liberation Sans|20|1</title_font>
   <label_font>Liberation Sans|14|1</label_font>
