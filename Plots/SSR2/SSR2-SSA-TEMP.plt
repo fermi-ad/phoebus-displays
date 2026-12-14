@@ -6,8 +6,8 @@
   <update_period>3.0</update_period>
   <scroll_step>5</scroll_step>
   <scroll>false</scroll>
-  <start>-1 hour</start>
-  <end>now</end>
+  <start>2026-12-14 11:00:00</start>
+  <end>2026-12-14 12:15:00</end>
   <archive_rescale>STAGGER</archive_rescale>
   <foreground>
     <red>0</red>
