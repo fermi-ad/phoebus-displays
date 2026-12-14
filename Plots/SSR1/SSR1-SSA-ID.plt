@@ -5,9 +5,9 @@
   <show_toolbar>true</show_toolbar>
   <update_period>3.0</update_period>
   <scroll_step>5</scroll_step>
-  <scroll>false</scroll>
-  <start>2026-12-14 10:40:15.000</start>
-  <end>2026-12-14 10:40:22.991</end>
+  <scroll>true</scroll>
+  <start>-1 hours</start>
+  <end>now</end>
   <archive_rescale>STAGGER</archive_rescale>
   <foreground>
     <red>0</red>
