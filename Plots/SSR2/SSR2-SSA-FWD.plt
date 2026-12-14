@@ -6,8 +6,8 @@
   <update_period>3.0</update_period>
   <scroll_step>5</scroll_step>
   <scroll>false</scroll>
-  <start>2021-07-08 12:00:00.000</start>
-  <end>2021-07-14 19:03:21.039</end>
+  <start>-1 hour</start>
+  <end>now</end>
   <archive_rescale>STAGGER</archive_rescale>
   <foreground>
     <red>0</red>
@@ -46,7 +46,7 @@
   </annotations>
   <pvlist>
     <pv>
-      <display_name>PSU 1</display_name>
+      <display_name>PSU1</display_name>
       <visible>true</visible>
       <name>$(dev)-1:RFFwd</name>
       <axis>0</axis>
@@ -76,7 +76,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>PSU 2</display_name>
+      <display_name>PSU2</display_name>
       <visible>true</visible>
       <name>$(dev)-2:RFFwd</name>
       <axis>0</axis>
@@ -106,7 +106,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>PSU 3</display_name>
+      <display_name>PSU3</display_name>
       <visible>true</visible>
       <name>$(dev)-3:RFFwd</name>
       <axis>0</axis>
@@ -136,7 +136,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>PSU 4</display_name>
+      <display_name>PSU4</display_name>
       <visible>true</visible>
       <name>$(dev)-4:RFFwd</name>
       <axis>0</axis>
@@ -166,7 +166,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>PSU 5</display_name>
+      <display_name>PSU5</display_name>
       <visible>true</visible>
       <name>$(dev)-5:RFFwd</name>
       <axis>0</axis>
@@ -196,7 +196,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>PSU 6</display_name>
+      <display_name>PSU6</display_name>
       <visible>true</visible>
       <name>$(dev)-6:RFFwd</name>
       <axis>0</axis>
@@ -226,7 +226,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>PSU 7</display_name>
+      <display_name>PSU7</display_name>
       <visible>true</visible>
       <name>$(dev)-7:RFFwd</name>
       <axis>0</axis>
@@ -256,7 +256,7 @@
       </archive>
     </pv>
     <pv>
-      <display_name>PSU 8</display_name>
+      <display_name>PSU8</display_name>
       <visible>true</visible>
       <name>$(dev)-8:RFFwd</name>
       <axis>0</axis>
