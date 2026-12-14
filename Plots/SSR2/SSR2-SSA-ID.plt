@@ -7,7 +7,7 @@
   <scroll_step>5</scroll_step>
   <scroll>false</scroll>
   <start>2026-12-14 11:00:00</start>
-  <now</end>
+  <end>2026-12-14 12:15:00</end>
   <archive_rescale>STAGGER</archive_rescale>
   <foreground>
     <red>0</red>
