@@ -5,9 +5,9 @@
   <show_toolbar>true</show_toolbar>
   <update_period>3.0</update_period>
   <scroll_step>5</scroll_step>
-  <scroll>false</scroll>
-  <start>2021-07-08 12:00:00.000</start>
-  <end>2021-07-14 19:01:10.000</end>
+  <scroll>true</scroll>
+  <start>-1 hours</start>
+  <end>now</end>
   <archive_rescale>STAGGER</archive_rescale>
   <foreground>
     <red>0</red>
@@ -65,14 +65,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
@@ -95,14 +90,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
@@ -125,14 +115,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
@@ -155,14 +140,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
@@ -185,14 +165,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
@@ -215,14 +190,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
@@ -245,14 +215,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
     <pv>
@@ -275,14 +240,9 @@
       <ring_size>5000</ring_size>
       <request>OPTIMIZED</request>
       <archive>
-        <name>archiver2</name>
-        <url>pbraw://archiver2.fnal.gov:17668/retrieval</url>
+        <name>archiver1</name>
+        <url>pbraw://archiver1.fnal.gov:17668/retrieval</url>
         <key>1</key>
-      </archive>
-      <archive>
-        <name>vclx4</name>
-        <url>pbraw://vclx4.fnal.gov:17668/retrieval</url>
-        <key>2</key>
       </archive>
     </pv>
   </pvlist>
