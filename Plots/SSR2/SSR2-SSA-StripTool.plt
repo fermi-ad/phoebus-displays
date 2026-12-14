@@ -8,7 +8,7 @@
   <scroll_step>5</scroll_step>
   <scroll>true</scroll>
   <start>-30 minutes</start>
-  <end>now</end>
+  <end>2026-12-14 12:15:00</end>
   <archive_rescale>NONE</archive_rescale>
   <foreground>
     <red>0</red>
