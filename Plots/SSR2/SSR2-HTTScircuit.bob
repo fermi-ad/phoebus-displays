@@ -1,19 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
-  <name>5K Circuit Valves</name>
+  <name>HTTS Strip Charts</name>
   <width>1400</width>
-  <height>1000</height>
+  <height>1500</height>
+  <widget type="rectangle" version="2.0.0">
+    <name>Rectangle_4</name>
+    <x>1256</x>
+    <y>1143</y>
+    <width>140</width>
+    <height>127</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <background_color>
+      <color red="128" green="128" blue="128">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>Rectangle_3</name>
+    <x>1256</x>
+    <y>804</y>
+    <width>140</width>
+    <height>170</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="Grid" red="128" green="128" blue="128">
+      </color>
+    </background_color>
+  </widget>
   <widget type="stripchart" version="2.1.0">
     <name>Strip Chart_1</name>
-    <x>40</x>
+    <x>20</x>
     <y>50</y>
-    <width>1200</width>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
-      </color>
-    </foreground_color>
+    <width>1230</width>
+    <height>370</height>
     <background_color>
-      <color red="0" green="0" blue="0">
+      <color name="Read_Background" red="240" green="240" blue="240">
       </color>
     </background_color>
     <show_grid>true</show_grid>
@@ -22,7 +51,6 @@
       <font family="Liberation Sans" style="REGULAR" size="11.0">
       </font>
     </scale_font>
-    <show_toolbar>false</show_toolbar>
     <show_legend>true</show_legend>
     <rules>
       <rule name="Show Trace 1" prop_id="traces[0].visible" out_exp="false">
@@ -62,7 +90,7 @@
         <show_grid>true</show_grid>
         <visible>true</visible>
         <color>
-          <color red="255" green="255" blue="255">
+          <color name="Text" red="0" green="0" blue="0">
           </color>
         </color>
       </y_axis>
@@ -70,7 +98,7 @@
     <traces>
       <trace>
         <name>PV612</name>
-        <y_pv>$(vlv)PV612:Open</y_pv>
+        <y_pv>$(system)PV612:Open</y_pv>
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
@@ -84,7 +112,7 @@
       </trace>
       <trace>
         <name>PV625</name>
-        <y_pv>$(vlv)PV625:Open</y_pv>
+        <y_pv>$(system)PV625:Open</y_pv>
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
@@ -98,7 +126,7 @@
       </trace>
       <trace>
         <name>PV613</name>
-        <y_pv>$(vlv)PV613:Open</y_pv>
+        <y_pv>$(system)PV613:Open</y_pv>
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
@@ -112,7 +140,7 @@
       </trace>
       <trace>
         <name>PV617</name>
-        <y_pv>$(vlv)PV617:Open</y_pv>
+        <y_pv>$(system)PV617:Open</y_pv>
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
@@ -135,12 +163,8 @@
       <font family="Liberation Sans" style="BOLD" size="22.0">
       </font>
     </font>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
-      </color>
-    </foreground_color>
     <background_color>
-      <color red="153" green="0" blue="0">
+      <color name="SSR2color" red="254" green="209" blue="65">
       </color>
     </background_color>
     <transparent>false</transparent>
@@ -150,14 +174,12 @@
   </widget>
   <widget type="stripchart" version="2.1.0">
     <name>Strip Chart_2</name>
-    <y>360</y>
-    <width>1240</width>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
-      </color>
-    </foreground_color>
+    <x>20</x>
+    <y>420</y>
+    <width>1230</width>
+    <height>333</height>
     <background_color>
-      <color red="0" green="0" blue="0">
+      <color name="Read_Background" red="240" green="240" blue="240">
       </color>
     </background_color>
     <show_grid>true</show_grid>
@@ -166,7 +188,6 @@
       <font family="Liberation Sans" style="REGULAR" size="11.0">
       </font>
     </scale_font>
-    <show_toolbar>false</show_toolbar>
     <show_legend>true</show_legend>
     <rules>
       <rule name="Show He Flow - high - trace" prop_id="traces[0].visible" out_exp="false">
@@ -218,7 +239,7 @@
         <show_grid>true</show_grid>
         <visible>true</visible>
         <color>
-          <color red="0" green="255" blue="255">
+          <color name="Text" red="0" green="0" blue="0">
           </color>
         </color>
       </y_axis>
@@ -231,15 +252,15 @@
         <show_grid>true</show_grid>
         <visible>true</visible>
         <color>
-          <color red="255" green="127" blue="0">
+          <color name="HWRcolor" red="0" green="181" blue="226">
           </color>
         </color>
       </y_axis>
     </y_axes>
     <traces>
       <trace>
-        <name>He Flow - high</name>
-        <y_pv>$(ghe)FT600A:GHeFlow</y_pv>
+        <name>FT600A - high</name>
+        <y_pv>$(system)FT600A:GHeFlow</y_pv>
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
@@ -252,12 +273,12 @@
         <visible>false</visible>
       </trace>
       <trace>
-        <name>He Flow - low</name>
-        <y_pv>$(ghe)FT600B:GHeFlow</y_pv>
+        <name>FT600B - low</name>
+        <y_pv>$(system)FT600B:GHeFlow</y_pv>
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
-          <color red="185" green="237" blue="224">
+          <color name="Attention" red="255" green="160" blue="0">
           </color>
         </color>
         <line_width>2</line_width>
@@ -267,7 +288,7 @@
       </trace>
       <trace>
         <name>40K Supply - PT612</name>
-        <y_pv>$(ghe)PT612:Pressure</y_pv>
+        <y_pv>$(system)PT612:Pressure</y_pv>
         <axis>1</axis>
         <trace_type>2</trace_type>
         <color>
@@ -281,7 +302,7 @@
       </trace>
       <trace>
         <name>Warm He Supply - PT711H</name>
-        <y_pv>$(ghe)PT711H:Pressure</y_pv>
+        <y_pv>$(system)PT711:Pressure</y_pv>
         <axis>1</axis>
         <trace_type>2</trace_type>
         <color>
@@ -295,7 +316,7 @@
       </trace>
       <trace>
         <name>80K Return - PT613</name>
-        <y_pv>$(ghe)PT613H:Pressure</y_pv>
+        <y_pv>$(system)PT613:Pressure</y_pv>
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
@@ -309,7 +330,7 @@
       </trace>
       <trace>
         <name>Suction Return - 1PTLSL</name>
-        <y_pv>$(ghe)1PTLSL:Pressure</y_pv>
+        <y_pv>$(system)1PTLSL:Pressure</y_pv>
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
@@ -325,15 +346,12 @@
   </widget>
   <widget type="stripchart" version="2.1.0">
     <name>Strip Chart_3</name>
-    <x>40</x>
-    <y>670</y>
-    <width>1200</width>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
-      </color>
-    </foreground_color>
+    <x>20</x>
+    <y>753</y>
+    <width>1230</width>
+    <height>340</height>
     <background_color>
-      <color red="0" green="0" blue="0">
+      <color name="Read_Background" red="240" green="240" blue="240">
       </color>
     </background_color>
     <show_grid>true</show_grid>
@@ -342,7 +360,6 @@
       <font family="Liberation Sans" style="REGULAR" size="11.0">
       </font>
     </scale_font>
-    <show_toolbar>false</show_toolbar>
     <show_legend>true</show_legend>
     <rules>
       <rule name="Show Trace 1" prop_id="traces[0].visible" out_exp="false">
@@ -393,6 +410,12 @@
         </exp>
         <pv_name>loc://t8</pv_name>
       </rule>
+      <rule name="Show Trace 9" prop_id="traces[8].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://t9</pv_name>
+      </rule>
     </rules>
     <start>-12 hour</start>
     <end>now</end>
@@ -406,7 +429,20 @@
         <show_grid>true</show_grid>
         <visible>true</visible>
         <color>
-          <color red="255" green="255" blue="255">
+          <color name="Text" red="0" green="0" blue="0">
+          </color>
+        </color>
+      </y_axis>
+      <y_axis>
+        <title>dT (K)</title>
+        <autoscale>false</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>0.0</minimum>
+        <maximum>105.0</maximum>
+        <show_grid>true</show_grid>
+        <visible>true</visible>
+        <color>
+          <color name="MAJOR" red="255" green="0" blue="0">
           </color>
         </color>
       </y_axis>
@@ -432,7 +468,7 @@
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
-          <color red="255" green="0" blue="0">
+          <color name="INVALID" red="255" green="0" blue="255">
           </color>
         </color>
         <line_width>2</line_width>
@@ -474,7 +510,7 @@
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
-          <color red="255" green="255" blue="0">
+          <color name="Write_Background" red="128" green="255" blue="255">
           </color>
         </color>
         <line_width>2</line_width>
@@ -488,7 +524,7 @@
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
-          <color red="0" green="234" blue="255">
+          <color name="MINOR" red="255" green="128" blue="0">
           </color>
         </color>
         <line_width>2</line_width>
@@ -502,7 +538,7 @@
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
-          <color red="255" green="127" blue="0">
+          <color name="SSR2color" red="254" green="209" blue="65">
           </color>
         </color>
         <line_width>2</line_width>
@@ -516,7 +552,21 @@
         <axis>0</axis>
         <trace_type>2</trace_type>
         <color>
-          <color red="191" green="255" blue="0">
+          <color name="HWRcolor" red="0" green="181" blue="226">
+          </color>
+        </color>
+        <line_width>2</line_width>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>false</visible>
+      </trace>
+      <trace>
+        <name>HTTS dT</name>
+        <y_pv>$(system)S2HTTSDTMX2:Temp</y_pv>
+        <axis>1</axis>
+        <trace_type>2</trace_type>
+        <color>
+          <color name="STOP" red="255" green="0" blue="0">
           </color>
         </color>
         <line_width>2</line_width>
@@ -528,8 +578,8 @@
   </widget>
   <widget type="group" version="3.0.0">
     <name>Group</name>
-    <x>1250</x>
-    <y>370</y>
+    <x>1256</x>
+    <y>418</y>
     <width>140</width>
     <height>150</height>
     <style>3</style>
@@ -593,7 +643,7 @@ Traces</text>
       <width>130</width>
       <height>15</height>
       <foreground_color>
-        <color red="185" green="237" blue="224">
+        <color name="Attention" red="255" green="160" blue="0">
         </color>
       </foreground_color>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -657,7 +707,7 @@ Traces</text>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Group</name>
-    <x>1250</x>
+    <x>1256</x>
     <y>50</y>
     <width>140</width>
     <height>120</height>
@@ -756,161 +806,517 @@ Traces</text>
       <border_alarm_sensitive>false</border_alarm_sensitive>
     </widget>
   </widget>
-  <widget type="group" version="3.0.0">
-    <name>Group</name>
-    <x>1250</x>
-    <y>670</y>
-    <width>140</width>
-    <height>195</height>
-    <style>3</style>
-    <transparent>true</transparent>
-    <widget type="label" version="2.0.0">
-      <name>Label_4</name>
-      <text>Select
+  <widget type="label" version="2.0.0">
+    <name>Label_4</name>
+    <text>Select
 Temperature
 Traces</text>
-      <width>140</width>
-      <height>50</height>
-      <font>
-        <font family="Liberation Sans" style="BOLD" size="14.0">
-        </font>
+    <x>1256</x>
+    <y>754</y>
+    <width>140</width>
+    <height>50</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="14.0">
       </font>
-      <background_color>
-        <color name="Button_Background" red="210" green="210" blue="210">
+    </font>
+    <background_color>
+      <color name="Button_Background" red="210" green="210" blue="210">
+      </color>
+    </background_color>
+    <transparent>false</transparent>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+    <border_width>1</border_width>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_11</name>
+    <pv_name>loc://t1</pv_name>
+    <label>TX060</label>
+    <x>1261</x>
+    <y>809</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="0" green="0" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_25</name>
+    <pv_name>loc://t2</pv_name>
+    <label>TX061</label>
+    <x>1261</x>
+    <y>825</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color name="INVALID" red="255" green="0" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_26</name>
+    <pv_name>loc://t3</pv_name>
+    <label>TX063</label>
+    <x>1261</x>
+    <y>841</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="0" green="255" blue="0">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_27</name>
+    <pv_name>loc://t4</pv_name>
+    <label>TX064</label>
+    <x>1261</x>
+    <y>858</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="170" green="0" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_29</name>
+    <pv_name>loc://t5</pv_name>
+    <label>TX066</label>
+    <x>1261</x>
+    <y>875</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="0" green="234" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_30</name>
+    <pv_name>loc://t6</pv_name>
+    <label>TX067</label>
+    <x>1261</x>
+    <y>893</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="255" green="127" blue="0">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_31</name>
+    <pv_name>loc://t7</pv_name>
+    <label>TX068</label>
+    <x>1261</x>
+    <y>912</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color name="SSR2color" red="254" green="209" blue="65">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_32</name>
+    <pv_name>loc://t8</pv_name>
+    <label>TX069</label>
+    <x>1261</x>
+    <y>930</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="0" green="149" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_35</name>
+    <pv_name>loc://t9</pv_name>
+    <label>HTTS dT</label>
+    <x>1261</x>
+    <y>949</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color name="STOP" red="255" green="0" blue="0">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="stripchart" version="2.1.0">
+    <name>Strip Chart_4</name>
+    <x>20</x>
+    <y>1095</y>
+    <width>1230</width>
+    <height>333</height>
+    <background_color>
+      <color name="Read_Background" red="240" green="240" blue="240">
+      </color>
+    </background_color>
+    <show_grid>true</show_grid>
+    <title>Cooldown Plot</title>
+    <scale_font>
+      <font family="Liberation Sans" style="REGULAR" size="11.0">
+      </font>
+    </scale_font>
+    <show_legend>true</show_legend>
+    <rules>
+      <rule name="Show He Flow - high - trace" prop_id="traces[0].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD1</pv_name>
+      </rule>
+      <rule name="Show He Flow - low - trace" prop_id="traces[1].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD2</pv_name>
+      </rule>
+      <rule name="Show Flow - AXIS" prop_id="y_axes[0].visible" out_exp="false">
+        <exp bool_exp="pv0 || pv1">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD1</pv_name>
+        <pv_name>loc://CD2</pv_name>
+      </rule>
+      <rule name="Show GHe 40K Supply pressure" prop_id="traces[2].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD3</pv_name>
+      </rule>
+      <rule name="Show Pressure - AXIS" prop_id="y_axes[1].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD3</pv_name>
+      </rule>
+      <rule name="Show HTTS Diff Temp" prop_id="traces[3].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD4</pv_name>
+      </rule>
+      <rule name="Show 40K Temp" prop_id="traces[4].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD5</pv_name>
+      </rule>
+      <rule name="Show Temp - AXIS" prop_id="y_axes[2].visible" out_exp="false">
+        <exp bool_exp="pv0 || pv1">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD4</pv_name>
+        <pv_name>loc://CD5</pv_name>
+      </rule>
+      <rule name="Show Warm He Valve" prop_id="traces[5].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD6</pv_name>
+      </rule>
+      <rule name="Show 40K Valve" prop_id="traces[6].visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD7</pv_name>
+      </rule>
+      <rule name="Show Valve - AXIS" prop_id="y_axes[3].visible" out_exp="false">
+        <exp bool_exp="pv0 || pv1">
+          <value>true</value>
+        </exp>
+        <pv_name>loc://CD7</pv_name>
+        <pv_name>loc://CD6</pv_name>
+      </rule>
+    </rules>
+    <start>-12 hour</start>
+    <end>now</end>
+    <y_axes>
+      <y_axis>
+        <title>He Flow (g/s)</title>
+        <autoscale>true</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>-5.0</minimum>
+        <maximum>100.0</maximum>
+        <show_grid>true</show_grid>
+        <visible>false</visible>
+        <color>
+          <color name="Text" red="0" green="0" blue="0">
+          </color>
         </color>
-      </background_color>
-      <transparent>false</transparent>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <wrap_words>false</wrap_words>
-      <border_width>1</border_width>
-    </widget>
-    <widget type="rectangle" version="2.0.0">
-      <name>Rectangle_3</name>
-      <y>50</y>
-      <width>140</width>
-      <height>145</height>
-      <line_width>1</line_width>
-      <line_color>
-        <color red="0" green="0" blue="0">
+      </y_axis>
+      <y_axis>
+        <title>GHe Pressure (psig)</title>
+        <autoscale>true</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>0.0</minimum>
+        <maximum>250.0</maximum>
+        <show_grid>true</show_grid>
+        <visible>false</visible>
+        <color>
+          <color name="HWRcolor" red="0" green="181" blue="226">
+          </color>
         </color>
-      </line_color>
-      <background_color>
-        <color name="Grid" red="128" green="128" blue="128">
+      </y_axis>
+      <y_axis>
+        <title>He Temp (K)</title>
+        <autoscale>true</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>0.0</minimum>
+        <maximum>300.0</maximum>
+        <show_grid>true</show_grid>
+        <visible>false</visible>
+        <color>
+          <color name="Grid" red="128" green="128" blue="128">
+          </color>
         </color>
-      </background_color>
-    </widget>
-    <widget type="checkbox" version="2.0.0">
-      <name>Check Box_11</name>
-      <pv_name>loc://t1</pv_name>
-      <label>TX060</label>
-      <x>5</x>
-      <y>55</y>
-      <width>130</width>
-      <height>15</height>
-      <foreground_color>
-        <color red="0" green="0" blue="255">
+      </y_axis>
+      <y_axis>
+        <title>Valve Position (%)</title>
+        <autoscale>true</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>0.0</minimum>
+        <maximum>100.0</maximum>
+        <show_grid>true</show_grid>
+        <visible>false</visible>
+        <color>
+          <color name="SMpurple" red="220" green="185" blue="235">
+          </color>
         </color>
-      </foreground_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="checkbox" version="2.0.0">
-      <name>Check Box_25</name>
-      <pv_name>loc://t2</pv_name>
-      <label>TX061</label>
-      <x>5</x>
-      <y>71</y>
-      <width>130</width>
-      <height>15</height>
-      <foreground_color>
-        <color red="255" green="0" blue="0">
+      </y_axis>
+    </y_axes>
+    <traces>
+      <trace>
+        <name>FT600A - high</name>
+        <y_pv>$(system)FT600A:GHeFlow</y_pv>
+        <axis>0</axis>
+        <trace_type>2</trace_type>
+        <color>
+          <color red="0" green="255" blue="255">
+          </color>
         </color>
-      </foreground_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="checkbox" version="2.0.0">
-      <name>Check Box_26</name>
-      <pv_name>loc://t3</pv_name>
-      <label>TX063</label>
-      <x>5</x>
-      <y>86</y>
-      <width>130</width>
-      <height>15</height>
-      <foreground_color>
-        <color red="0" green="255" blue="0">
+        <line_width>2</line_width>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>false</visible>
+      </trace>
+      <trace>
+        <name>FT600B - low</name>
+        <y_pv>$(system)FT600B:GHeFlow</y_pv>
+        <axis>0</axis>
+        <trace_type>2</trace_type>
+        <color>
+          <color name="Attention" red="255" green="160" blue="0">
+          </color>
         </color>
-      </foreground_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="checkbox" version="2.0.0">
-      <name>Check Box_27</name>
-      <pv_name>loc://t4</pv_name>
-      <label>TX064</label>
-      <x>5</x>
-      <y>102</y>
-      <width>130</width>
-      <height>15</height>
-      <foreground_color>
-        <color red="170" green="0" blue="255">
+        <line_width>2</line_width>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>false</visible>
+      </trace>
+      <trace>
+        <name>40K Supply - PT612</name>
+        <y_pv>$(system)PT612:Pressure</y_pv>
+        <axis>1</axis>
+        <trace_type>2</trace_type>
+        <color>
+          <color red="0" green="0" blue="255">
+          </color>
         </color>
-      </foreground_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="checkbox" version="2.0.0">
-      <name>Check Box_29</name>
-      <pv_name>loc://t5</pv_name>
-      <label>TX066</label>
-      <x>5</x>
-      <y>120</y>
-      <width>130</width>
-      <height>15</height>
-      <foreground_color>
-        <color red="0" green="234" blue="255">
+        <line_width>2</line_width>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>false</visible>
+      </trace>
+      <trace>
+        <name>HTTS dT</name>
+        <y_pv>$(system)S2HTTSDTMX2:Temp</y_pv>
+        <axis>2</axis>
+        <trace_type>2</trace_type>
+        <color>
+          <color red="255" green="0" blue="0">
+          </color>
         </color>
-      </foreground_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="checkbox" version="2.0.0">
-      <name>Check Box_30</name>
-      <pv_name>loc://t6</pv_name>
-      <label>TX067</label>
-      <x>5</x>
-      <y>139</y>
-      <width>130</width>
-      <height>15</height>
-      <foreground_color>
-        <color red="255" green="127" blue="0">
+        <line_width>2</line_width>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>false</visible>
+      </trace>
+      <trace>
+        <name>40K Supply - TX037A</name>
+        <y_pv>$(system)TX037A:Temp</y_pv>
+        <axis>2</axis>
+        <trace_type>2</trace_type>
+        <color>
+          <color red="0" green="255" blue="0">
+          </color>
         </color>
-      </foreground_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="checkbox" version="2.0.0">
-      <name>Check Box_31</name>
-      <pv_name>loc://t7</pv_name>
-      <label>TX068</label>
-      <x>5</x>
-      <y>156</y>
-      <width>130</width>
-      <height>15</height>
-      <foreground_color>
-        <color red="191" green="255" blue="0">
+        <line_width>2</line_width>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>false</visible>
+      </trace>
+      <trace>
+        <name>Warm He - PV625</name>
+        <y_pv>$(system)PV625:Open</y_pv>
+        <axis>3</axis>
+        <trace_type>2</trace_type>
+        <color>
+          <color red="170" green="0" blue="255">
+          </color>
         </color>
-      </foreground_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
-    <widget type="checkbox" version="2.0.0">
-      <name>Check Box_32</name>
-      <pv_name>loc://t8</pv_name>
-      <label>TX069</label>
-      <x>5</x>
-      <y>175</y>
-      <width>130</width>
-      <height>15</height>
-      <foreground_color>
-        <color red="0" green="149" blue="255">
+        <line_width>2</line_width>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>false</visible>
+      </trace>
+      <trace>
+        <name>40K - PV612</name>
+        <y_pv>$(system)PV612:Open</y_pv>
+        <axis>3</axis>
+        <trace_type>2</trace_type>
+        <color>
+          <color name="INVALID" red="255" green="0" blue="255">
+          </color>
         </color>
-      </foreground_color>
-      <border_alarm_sensitive>false</border_alarm_sensitive>
-    </widget>
+        <line_width>2</line_width>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>false</visible>
+      </trace>
+    </traces>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>Label_5</name>
+    <text>Select Traces</text>
+    <x>1256</x>
+    <y>1093</y>
+    <width>140</width>
+    <height>50</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <background_color>
+      <color name="Button_Background" red="210" green="210" blue="210">
+      </color>
+    </background_color>
+    <transparent>false</transparent>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <wrap_words>false</wrap_words>
+    <border_width>1</border_width>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_21</name>
+    <pv_name>loc://CD1</pv_name>
+    <label>He Flow -high</label>
+    <x>1261</x>
+    <y>1148</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="0" green="255" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_22</name>
+    <pv_name>loc://CD2</pv_name>
+    <label>He Flow - low</label>
+    <x>1261</x>
+    <y>1163</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color name="Attention" red="255" green="160" blue="0">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_28</name>
+    <pv_name>loc://CD3</pv_name>
+    <label>40K Supply Pres</label>
+    <x>1261</x>
+    <y>1178</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="0" green="0" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_36</name>
+    <pv_name>loc://CD6</pv_name>
+    <label>Warm He Supply</label>
+    <x>1261</x>
+    <y>1223</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="170" green="0" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_37</name>
+    <pv_name>loc://CD4</pv_name>
+    <label>Shield dT</label>
+    <x>1261</x>
+    <y>1193</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="255" green="0" blue="0">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_38</name>
+    <pv_name>loc://CD5</pv_name>
+    <label>40K Supply Temp</label>
+    <x>1261</x>
+    <y>1208</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color red="0" green="255" blue="0">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="checkbox" version="2.0.0">
+    <name>Check Box_39</name>
+    <pv_name>loc://CD7</pv_name>
+    <label>40K Supply</label>
+    <x>1261</x>
+    <y>1242</y>
+    <width>130</width>
+    <height>15</height>
+    <foreground_color>
+      <color name="INVALID" red="255" green="0" blue="255">
+      </color>
+    </foreground_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
 </display>
