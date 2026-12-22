@@ -26,6 +26,14 @@
   </background_color>
   <grid_step_x>5</grid_step_x>
   <grid_step_y>5</grid_step_y>
+  <widget type="picture" version="2.0.0">
+    <name>Picture</name>
+    <file>../../images/SSR2Cryostat.png</file>
+    <x>240</x>
+    <y>556</y>
+    <width>1025</width>
+    <height>360</height>
+  </widget>
   <widget type="polyline" version="2.0.0">
     <name>Polyline_98</name>
     <x>569</x>
@@ -61,14 +69,6 @@
       <color red="0" green="0" blue="0">
       </color>
     </line_color>
-  </widget>
-  <widget type="picture" version="2.0.0">
-    <name>Picture</name>
-    <file>../../images/SSR2Cryostat.png</file>
-    <x>240</x>
-    <y>556</y>
-    <width>1025</width>
-    <height>360</height>
   </widget>
   <widget type="polygon" version="2.0.0">
     <name>Polygon</name>
@@ -168,34 +168,6 @@
     <height>1195</height>
     <line_width>1</line_width>
     <transparent>true</transparent>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_42</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Heater Display</description>
-        <file>../Common/cryo-embedded-displays/HeaterCtrlCavities.bob</file>
-        <macros>
-          <dev>HTRVSL</dev>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>1095</x>
-    <y>826</y>
-    <width>50</width>
-    <height>20</height>
-    <transparent>true</transparent>
-    <rules>
-      <rule name="Show" prop_id="name" out_exp="false">
-        <exp bool_exp="pv0&gt;=0.1">
-          <value>Action Button_7</value>
-        </exp>
-        <pv_name>sim://sine</pv_name>
-      </rule>
-    </rules>
-    <tooltip>$(actions)</tooltip>
   </widget>
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_21</name>
@@ -772,60 +744,6 @@
       </widget>
     </widget>
   </widget>
-  <widget type="group" version="3.0.0">
-    <name>Group</name>
-    <x>1095</x>
-    <y>831</y>
-    <width>45</width>
-    <height>10</height>
-    <style>3</style>
-    <transparent>true</transparent>
-    <widget type="polyline" version="2.0.0">
-      <name>Polyline_110</name>
-      <width>45</width>
-      <height>10</height>
-      <visible>false</visible>
-      <points>
-        <point x="0.0" y="5.0">
-        </point>
-        <point x="2.5" y="5.0">
-        </point>
-        <point x="5.0" y="0.0">
-        </point>
-        <point x="10.0" y="10.0">
-        </point>
-        <point x="15.0" y="0.0">
-        </point>
-        <point x="20.0" y="10.0">
-        </point>
-        <point x="25.0" y="0.0">
-        </point>
-        <point x="30.0" y="10.0">
-        </point>
-        <point x="35.0" y="0.0">
-        </point>
-        <point x="40.0" y="10.0">
-        </point>
-        <point x="42.5" y="5.0">
-        </point>
-        <point x="45.0" y="5.0">
-        </point>
-      </points>
-      <line_color>
-        <color red="255" green="0" blue="0">
-        </color>
-      </line_color>
-      <arrow_length>10</arrow_length>
-      <rules>
-        <rule name="Heater On" prop_id="visible" out_exp="false">
-          <exp bool_exp="pv0">
-            <value>true</value>
-          </exp>
-          <pv_name>$(system)HTRCV0:HTRON</pv_name>
-        </rule>
-      </rules>
-    </widget>
-  </widget>
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_47</name>
     <macros>
@@ -945,8 +863,8 @@
     <name>Action Button_8</name>
     <actions execute_as_one="true">
       <action type="open_display">
-        <description>Open Magnet Details</description>
-        <file>MagnetDetails.bob</file>
+        <description>Open Magnet 1 Details</description>
+        <file>SSR2MagnetDetails.bob</file>
         <macros>
           <system>$(P)</system>
           <mag>1</mag>
@@ -977,168 +895,6 @@
     <y>746</y>
     <width>65</width>
     <height>35</height>
-  </widget>
-  <widget type="group" version="3.0.0">
-    <name>Group</name>
-    <x>535</x>
-    <y>831</y>
-    <width>45</width>
-    <height>10</height>
-    <style>3</style>
-    <transparent>true</transparent>
-    <widget type="polyline" version="2.0.0">
-      <name>Polyline_106</name>
-      <width>45</width>
-      <height>10</height>
-      <visible>false</visible>
-      <points>
-        <point x="0.0" y="5.0">
-        </point>
-        <point x="2.5" y="5.0">
-        </point>
-        <point x="5.0" y="0.0">
-        </point>
-        <point x="10.0" y="10.0">
-        </point>
-        <point x="15.0" y="0.0">
-        </point>
-        <point x="20.0" y="10.0">
-        </point>
-        <point x="25.0" y="0.0">
-        </point>
-        <point x="30.0" y="10.0">
-        </point>
-        <point x="35.0" y="0.0">
-        </point>
-        <point x="40.0" y="10.0">
-        </point>
-        <point x="42.5" y="5.0">
-        </point>
-        <point x="45.0" y="5.0">
-        </point>
-      </points>
-      <line_color>
-        <color red="255" green="0" blue="0">
-        </color>
-      </line_color>
-      <arrow_length>10</arrow_length>
-      <rules>
-        <rule name="Heater On" prop_id="visible" out_exp="false">
-          <exp bool_exp="pv0">
-            <value>true</value>
-          </exp>
-          <pv_name>$(system)HTRCV0:HTRON</pv_name>
-        </rule>
-      </rules>
-    </widget>
-  </widget>
-  <widget type="group" version="3.0.0">
-    <name>Group</name>
-    <x>872</x>
-    <y>831</y>
-    <width>45</width>
-    <height>10</height>
-    <style>3</style>
-    <transparent>true</transparent>
-    <widget type="polyline" version="2.0.0">
-      <name>Polyline_107</name>
-      <width>45</width>
-      <height>10</height>
-      <visible>false</visible>
-      <points>
-        <point x="0.0" y="5.0">
-        </point>
-        <point x="2.5" y="5.0">
-        </point>
-        <point x="5.0" y="0.0">
-        </point>
-        <point x="10.0" y="10.0">
-        </point>
-        <point x="15.0" y="0.0">
-        </point>
-        <point x="20.0" y="10.0">
-        </point>
-        <point x="25.0" y="0.0">
-        </point>
-        <point x="30.0" y="10.0">
-        </point>
-        <point x="35.0" y="0.0">
-        </point>
-        <point x="40.0" y="10.0">
-        </point>
-        <point x="42.5" y="5.0">
-        </point>
-        <point x="45.0" y="5.0">
-        </point>
-      </points>
-      <line_color>
-        <color red="255" green="0" blue="0">
-        </color>
-      </line_color>
-      <arrow_length>10</arrow_length>
-      <rules>
-        <rule name="Heater On" prop_id="visible" out_exp="false">
-          <exp bool_exp="pv0">
-            <value>true</value>
-          </exp>
-          <pv_name>$(system)HTRCV0:HTRON</pv_name>
-        </rule>
-      </rules>
-    </widget>
-  </widget>
-  <widget type="group" version="3.0.0">
-    <name>Group_1</name>
-    <x>760</x>
-    <y>831</y>
-    <width>45</width>
-    <height>10</height>
-    <style>3</style>
-    <transparent>true</transparent>
-    <widget type="polyline" version="2.0.0">
-      <name>Polyline_109</name>
-      <width>45</width>
-      <height>10</height>
-      <visible>false</visible>
-      <points>
-        <point x="0.0" y="5.0">
-        </point>
-        <point x="2.5" y="5.0">
-        </point>
-        <point x="5.0" y="0.0">
-        </point>
-        <point x="10.0" y="10.0">
-        </point>
-        <point x="15.0" y="0.0">
-        </point>
-        <point x="20.0" y="10.0">
-        </point>
-        <point x="25.0" y="0.0">
-        </point>
-        <point x="30.0" y="10.0">
-        </point>
-        <point x="35.0" y="0.0">
-        </point>
-        <point x="40.0" y="10.0">
-        </point>
-        <point x="42.5" y="5.0">
-        </point>
-        <point x="45.0" y="5.0">
-        </point>
-      </points>
-      <line_color>
-        <color red="255" green="0" blue="0">
-        </color>
-      </line_color>
-      <arrow_length>10</arrow_length>
-      <rules>
-        <rule name="Heater On" prop_id="visible" out_exp="false">
-          <exp bool_exp="pv0">
-            <value>true</value>
-          </exp>
-          <pv_name>$(system)HTRCV0:HTRON</pv_name>
-        </rule>
-      </rules>
-    </widget>
   </widget>
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_54</name>
@@ -1199,8 +955,8 @@
     <name>Action Button_9</name>
     <actions>
       <action type="open_display">
-        <description>Open Magnet Details</description>
-        <file>MagnetDetails.bob</file>
+        <description>Open Magnet 2 Details</description>
+        <file>SSR2MagnetDetails.bob</file>
         <macros>
           <system>$(P)</system>
           <mag>2</mag>
@@ -1220,8 +976,8 @@
     <name>Action Button_12</name>
     <actions>
       <action type="open_display">
-        <description>Open Magnet Details</description>
-        <file>MagnetDetails.bob</file>
+        <description>Open Magnet 3 Details</description>
+        <file>SSR2MagnetDetails.bob</file>
         <macros>
           <system>$(P)</system>
           <mag>3</mag>
@@ -1235,118 +991,6 @@
     <width>35</width>
     <height>40</height>
     <transparent>true</transparent>
-    <tooltip>$(actions)</tooltip>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_38</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Heater Display</description>
-        <file>../Common/cryo-embedded-displays/HeaterCtrlCavities.bob</file>
-        <macros>
-          <dev>HTRVSL</dev>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>425</x>
-    <y>826</y>
-    <width>50</width>
-    <height>20</height>
-    <transparent>true</transparent>
-    <rules>
-      <rule name="Show" prop_id="name" out_exp="false">
-        <exp bool_exp="pv0&gt;=0.1">
-          <value>Action Button_7</value>
-        </exp>
-        <pv_name>sim://sine</pv_name>
-      </rule>
-    </rules>
-    <tooltip>$(actions)</tooltip>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_39</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Heater Display</description>
-        <file>../Common/cryo-embedded-displays/HeaterCtrlCavities.bob</file>
-        <macros>
-          <dev>HTRVSL</dev>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>530</x>
-    <y>826</y>
-    <width>50</width>
-    <height>20</height>
-    <transparent>true</transparent>
-    <rules>
-      <rule name="Show" prop_id="name" out_exp="false">
-        <exp bool_exp="pv0&gt;=0.1">
-          <value>Action Button_7</value>
-        </exp>
-        <pv_name>sim://sine</pv_name>
-      </rule>
-    </rules>
-    <tooltip>$(actions)</tooltip>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_40</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Heater Display</description>
-        <file>../Common/cryo-embedded-displays/HeaterCtrlCavities.bob</file>
-        <macros>
-          <dev>HTRVSL</dev>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>757</x>
-    <y>826</y>
-    <width>50</width>
-    <height>20</height>
-    <transparent>true</transparent>
-    <rules>
-      <rule name="Show" prop_id="name" out_exp="false">
-        <exp bool_exp="pv0&gt;=0.1">
-          <value>Action Button_7</value>
-        </exp>
-        <pv_name>sim://sine</pv_name>
-      </rule>
-    </rules>
-    <tooltip>$(actions)</tooltip>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_41</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Heater Display</description>
-        <file>../Common/cryo-embedded-displays/HeaterCtrlCavities.bob</file>
-        <macros>
-          <dev>HTRVSL</dev>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>870</x>
-    <y>826</y>
-    <width>50</width>
-    <height>20</height>
-    <transparent>true</transparent>
-    <rules>
-      <rule name="Show" prop_id="name" out_exp="false">
-        <exp bool_exp="pv0&gt;=0.1">
-          <value>Action Button_7</value>
-        </exp>
-        <pv_name>sim://sine</pv_name>
-      </rule>
-    </rules>
     <tooltip>$(actions)</tooltip>
   </widget>
   <widget type="polyline" version="2.0.0">
@@ -1591,48 +1235,6 @@
     <vertical_alignment>1</vertical_alignment>
     <border_width>1</border_width>
   </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Cavity Details</description>
-        <file>CavityDetails.bob</file>
-        <macros>
-          <system>$(P)</system>
-          <cav>1</cav>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>405</x>
-    <y>751</y>
-    <width>85</width>
-    <height>70</height>
-    <transparent>true</transparent>
-    <tooltip>$(actions)</tooltip>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_16</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Cavity Details</description>
-        <file>CavityDetails.bob</file>
-        <macros>
-          <system>$(P)</system>
-          <cav>5</cav>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>1075</x>
-    <y>751</y>
-    <width>85</width>
-    <height>70</height>
-    <transparent>true</transparent>
-    <tooltip>$(actions)</tooltip>
-  </widget>
   <widget type="polyline" version="2.0.0">
     <name>Polyline_66</name>
     <x>853</x>
@@ -1662,69 +1264,6 @@
       <point x="0.0" y="0.0">
       </point>
     </points>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_13</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Cavity Details</description>
-        <file>CavityDetails.bob</file>
-        <macros>
-          <system>$(P)</system>
-          <cav>2</cav>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>515</x>
-    <y>751</y>
-    <width>85</width>
-    <height>70</height>
-    <transparent>true</transparent>
-    <tooltip>$(actions)</tooltip>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_14</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Cavity Details</description>
-        <file>CavityDetails.bob</file>
-        <macros>
-          <system>$(P)</system>
-          <cav>3</cav>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>740</x>
-    <y>751</y>
-    <width>85</width>
-    <height>70</height>
-    <transparent>true</transparent>
-    <tooltip>$(actions)</tooltip>
-  </widget>
-  <widget type="action_button" version="3.0.0">
-    <name>Action Button_15</name>
-    <actions>
-      <action type="open_display">
-        <description>Open Cavity Details</description>
-        <file>CavityDetails.bob</file>
-        <macros>
-          <system>$(P)</system>
-          <cav>4</cav>
-        </macros>
-        <target>window</target>
-      </action>
-    </actions>
-    <text></text>
-    <x>853</x>
-    <y>751</y>
-    <width>85</width>
-    <height>75</height>
-    <transparent>true</transparent>
-    <tooltip>$(actions)</tooltip>
   </widget>
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_43</name>
@@ -2465,107 +2004,6 @@ Suction</text>
     <y>205</y>
     <width>115</width>
     <height>80</height>
-  </widget>
-  <widget type="polyline" version="2.0.0">
-    <name>Polyline_108</name>
-    <x>425</x>
-    <y>831</y>
-    <width>45</width>
-    <height>10</height>
-    <visible>false</visible>
-    <points>
-      <point x="0.0" y="5.0">
-      </point>
-      <point x="2.5" y="5.0">
-      </point>
-      <point x="5.0" y="0.0">
-      </point>
-      <point x="10.0" y="10.0">
-      </point>
-      <point x="15.0" y="0.0">
-      </point>
-      <point x="20.0" y="10.0">
-      </point>
-      <point x="25.0" y="0.0">
-      </point>
-      <point x="30.0" y="10.0">
-      </point>
-      <point x="35.0" y="0.0">
-      </point>
-      <point x="40.0" y="10.0">
-      </point>
-      <point x="42.5" y="5.0">
-      </point>
-      <point x="45.0" y="5.0">
-      </point>
-    </points>
-    <line_color>
-      <color red="255" green="0" blue="0">
-      </color>
-    </line_color>
-    <arrow_length>10</arrow_length>
-    <rules>
-      <rule name="Heater On" prop_id="visible" out_exp="false">
-        <exp bool_exp="pv0">
-          <value>true</value>
-        </exp>
-        <pv_name>$(system)HTRCV0:HTRON</pv_name>
-      </rule>
-    </rules>
-  </widget>
-  <widget type="group" version="3.0.0">
-    <name>Group</name>
-    <x>425</x>
-    <y>831</y>
-    <width>45</width>
-    <height>10</height>
-    <style>3</style>
-    <transparent>true</transparent>
-    <widget type="polyline" version="2.0.0">
-      <name>Polyline_63</name>
-      <width>45</width>
-      <height>10</height>
-      <visible>false</visible>
-      <points>
-        <point x="0.0" y="5.0">
-        </point>
-        <point x="2.5" y="5.0">
-        </point>
-        <point x="5.0" y="0.0">
-        </point>
-        <point x="10.0" y="10.0">
-        </point>
-        <point x="15.0" y="0.0">
-        </point>
-        <point x="20.0" y="10.0">
-        </point>
-        <point x="25.0" y="0.0">
-        </point>
-        <point x="30.0" y="10.0">
-        </point>
-        <point x="35.0" y="0.0">
-        </point>
-        <point x="40.0" y="10.0">
-        </point>
-        <point x="42.5" y="5.0">
-        </point>
-        <point x="45.0" y="5.0">
-        </point>
-      </points>
-      <line_color>
-        <color red="255" green="0" blue="0">
-        </color>
-      </line_color>
-      <arrow_length>10</arrow_length>
-      <rules>
-        <rule name="Show" prop_id="visible" out_exp="false">
-          <exp bool_exp="pv0">
-            <value>true</value>
-          </exp>
-          <pv_name>$(system)HTRCV0:HTRON</pv_name>
-        </rule>
-      </rules>
-    </widget>
   </widget>
   <widget type="embedded" version="2.0.0">
     <name>Embedded Display_56</name>
@@ -5248,6 +4686,663 @@ Motors</text>
           <pv_name>$(P)VAC_BLUSPCC1:VacP</pv_name>
         </rule>
       </rules>
+    </widget>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_23</name>
+    <actions>
+      <action type="open_display">
+        <description>Open Cavity 1 Details</description>
+        <file>SSR2CavityDetails.bob</file>
+        <macros>
+          <system>$(P)</system>
+          <cav>1</cav>
+          <ssa>3</ssa>
+          <rfpi>$(P)RFPI_KRIA</rfpi>
+          <CC_CH>0</CC_CH>
+          <CC_CAV>1</CC_CAV>
+          <num>CHCH_CH$(CC_CH)</num>
+        </macros>
+        <target>window</target>
+      </action>
+    </actions>
+    <text></text>
+    <x>405</x>
+    <y>760</y>
+    <width>85</width>
+    <height>65</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <transparent>true</transparent>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_24</name>
+    <actions>
+      <action type="open_display">
+        <description>Open Cavity 2 Details</description>
+        <file>SSR2CavityDetails.bob</file>
+        <macros>
+          <system>$(P)</system>
+          <cav>2</cav>
+          <ssa>4</ssa>
+          <rfpi>$(P)RFPI_KRIA</rfpi>
+          <CC_CH>0</CC_CH>
+          <CC_CAV>2</CC_CAV>
+          <num>CHCH_CH$(CC_CH)</num>
+        </macros>
+        <target>window</target>
+      </action>
+    </actions>
+    <text></text>
+    <x>515</x>
+    <y>760</y>
+    <width>85</width>
+    <height>65</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <transparent>true</transparent>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_25</name>
+    <actions>
+      <action type="open_display">
+        <description>Open Cavity 3 Details</description>
+        <file>SSR2CavityDetails.bob</file>
+        <macros>
+          <system>$(P)</system>
+          <cav>3</cav>
+          <ssa>6</ssa>
+          <rfpi>$(P)RFPI_KRIA</rfpi>
+          <CC_CH>1</CC_CH>
+          <CC_CAV>1</CC_CAV>
+          <num>CHCH_CH$(CC_CH)</num>
+        </macros>
+        <target>window</target>
+      </action>
+    </actions>
+    <text></text>
+    <x>740</x>
+    <y>760</y>
+    <width>85</width>
+    <height>65</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <transparent>true</transparent>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_26</name>
+    <actions>
+      <action type="open_display">
+        <description>Open Cavity 4 Details</description>
+        <file>SSR2CavityDetails.bob</file>
+        <macros>
+          <system>$(P)</system>
+          <cav>4</cav>
+          <ssa>7</ssa>
+          <rfpi>$(P)RFPI_KRIA</rfpi>
+          <CC_CH>1</CC_CH>
+          <CC_CAV>2</CC_CAV>
+          <num>CHCH_CH$(CC_CH)</num>
+        </macros>
+        <target>window</target>
+      </action>
+    </actions>
+    <text></text>
+    <x>853</x>
+    <y>760</y>
+    <width>85</width>
+    <height>65</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <transparent>true</transparent>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>Action Button_27</name>
+    <actions>
+      <action type="open_display">
+        <description>Open Cavity 5 Details</description>
+        <file>SSR2CavityDetails.bob</file>
+        <macros>
+          <system>$(P)</system>
+          <cav>5</cav>
+          <ssa>9</ssa>
+          <rfpi>$(P)RFPI_KRIA_KC6</rfpi>
+          <CC_CH>0</CC_CH>
+          <CC_CAV>1</CC_CAV>
+          <num>CHCH_CH$(CC_CH)</num>
+        </macros>
+        <target>window</target>
+      </action>
+    </actions>
+    <text></text>
+    <x>1075</x>
+    <y>760</y>
+    <width>85</width>
+    <height>65</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <transparent>true</transparent>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Group_31</name>
+    <x>872</x>
+    <y>825</y>
+    <width>45</width>
+    <height>20</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_47</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Heater Display</description>
+          <file>../Common/cryo-embedded-displays/HeaterCompensation.bob</file>
+          <macros>
+            <dev>RFCOMP</dev>
+            <htr1>HTRCV0</htr1>
+            <htr2>HTR041</htr2>
+            <intlk1>HTCV0</intlk1>
+            <intlk2>HT041</intlk2>
+            <IntlkCon>LT041 &lt; 10%</IntlkCon>
+          </macros>
+          <target>window</target>
+        </action>
+      </actions>
+      <text></text>
+      <width>45</width>
+      <height>20</height>
+      <transparent>true</transparent>
+      <rules>
+        <rule name="Show" prop_id="name" out_exp="false">
+          <exp bool_exp="pv0&gt;=0.1">
+            <value>Action Button_7</value>
+          </exp>
+          <pv_name>sim://sine</pv_name>
+        </rule>
+      </rules>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+    <widget type="group" version="3.0.0">
+      <name>Group_32</name>
+      <width>45</width>
+      <height>10</height>
+      <style>3</style>
+      <transparent>true</transparent>
+      <widget type="polyline" version="2.0.0">
+        <name>Polyline_71</name>
+        <width>45</width>
+        <height>10</height>
+        <visible>false</visible>
+        <points>
+          <point x="0.0" y="5.0">
+          </point>
+          <point x="2.5" y="5.0">
+          </point>
+          <point x="5.0" y="0.0">
+          </point>
+          <point x="10.0" y="10.0">
+          </point>
+          <point x="15.0" y="0.0">
+          </point>
+          <point x="20.0" y="10.0">
+          </point>
+          <point x="25.0" y="0.0">
+          </point>
+          <point x="30.0" y="10.0">
+          </point>
+          <point x="35.0" y="0.0">
+          </point>
+          <point x="40.0" y="10.0">
+          </point>
+          <point x="42.5" y="5.0">
+          </point>
+          <point x="45.0" y="5.0">
+          </point>
+        </points>
+        <line_color>
+          <color red="255" green="0" blue="0">
+          </color>
+        </line_color>
+        <arrow_length>10</arrow_length>
+        <rules>
+          <rule name="Show" prop_id="visible" out_exp="false">
+            <exp bool_exp="pv0">
+              <value>true</value>
+            </exp>
+            <pv_name>$(system)HTRCV0:HTRON</pv_name>
+          </rule>
+        </rules>
+      </widget>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Group_33</name>
+    <x>1095</x>
+    <y>825</y>
+    <width>45</width>
+    <height>20</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_48</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Heater Display</description>
+          <file>../Common/cryo-embedded-displays/HeaterCompensation.bob</file>
+          <macros>
+            <dev>RFCOMP</dev>
+            <htr1>HTRCV0</htr1>
+            <htr2>HTR041</htr2>
+            <intlk1>HTCV0</intlk1>
+            <intlk2>HT041</intlk2>
+            <IntlkCon>LT041 &lt; 10%</IntlkCon>
+          </macros>
+          <target>window</target>
+        </action>
+      </actions>
+      <text></text>
+      <width>45</width>
+      <height>20</height>
+      <transparent>true</transparent>
+      <rules>
+        <rule name="Show" prop_id="name" out_exp="false">
+          <exp bool_exp="pv0&gt;=0.1">
+            <value>Action Button_7</value>
+          </exp>
+          <pv_name>sim://sine</pv_name>
+        </rule>
+      </rules>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+    <widget type="group" version="3.0.0">
+      <name>Group_34</name>
+      <width>45</width>
+      <height>10</height>
+      <style>3</style>
+      <transparent>true</transparent>
+      <widget type="polyline" version="2.0.0">
+        <name>Polyline_75</name>
+        <width>45</width>
+        <height>10</height>
+        <visible>false</visible>
+        <points>
+          <point x="0.0" y="5.0">
+          </point>
+          <point x="2.5" y="5.0">
+          </point>
+          <point x="5.0" y="0.0">
+          </point>
+          <point x="10.0" y="10.0">
+          </point>
+          <point x="15.0" y="0.0">
+          </point>
+          <point x="20.0" y="10.0">
+          </point>
+          <point x="25.0" y="0.0">
+          </point>
+          <point x="30.0" y="10.0">
+          </point>
+          <point x="35.0" y="0.0">
+          </point>
+          <point x="40.0" y="10.0">
+          </point>
+          <point x="42.5" y="5.0">
+          </point>
+          <point x="45.0" y="5.0">
+          </point>
+        </points>
+        <line_color>
+          <color red="255" green="0" blue="0">
+          </color>
+        </line_color>
+        <arrow_length>10</arrow_length>
+        <rules>
+          <rule name="Show" prop_id="visible" out_exp="false">
+            <exp bool_exp="pv0">
+              <value>true</value>
+            </exp>
+            <pv_name>$(system)HTRCV0:HTRON</pv_name>
+          </rule>
+        </rules>
+      </widget>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Group_35</name>
+    <x>535</x>
+    <y>825</y>
+    <width>45</width>
+    <height>20</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_49</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Heater Display</description>
+          <file>../Common/cryo-embedded-displays/HeaterCompensation.bob</file>
+          <macros>
+            <dev>RFCOMP</dev>
+            <htr1>HTRCV0</htr1>
+            <htr2>HTR041</htr2>
+            <intlk1>HTCV0</intlk1>
+            <intlk2>HT041</intlk2>
+            <IntlkCon>LT041 &lt; 10%</IntlkCon>
+          </macros>
+          <target>window</target>
+        </action>
+      </actions>
+      <text></text>
+      <width>45</width>
+      <height>20</height>
+      <transparent>true</transparent>
+      <rules>
+        <rule name="Show" prop_id="name" out_exp="false">
+          <exp bool_exp="pv0&gt;=0.1">
+            <value>Action Button_7</value>
+          </exp>
+          <pv_name>sim://sine</pv_name>
+        </rule>
+      </rules>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+    <widget type="group" version="3.0.0">
+      <name>Group_36</name>
+      <width>45</width>
+      <height>10</height>
+      <style>3</style>
+      <transparent>true</transparent>
+      <widget type="polyline" version="2.0.0">
+        <name>Polyline_76</name>
+        <width>45</width>
+        <height>10</height>
+        <visible>false</visible>
+        <points>
+          <point x="0.0" y="5.0">
+          </point>
+          <point x="2.5" y="5.0">
+          </point>
+          <point x="5.0" y="0.0">
+          </point>
+          <point x="10.0" y="10.0">
+          </point>
+          <point x="15.0" y="0.0">
+          </point>
+          <point x="20.0" y="10.0">
+          </point>
+          <point x="25.0" y="0.0">
+          </point>
+          <point x="30.0" y="10.0">
+          </point>
+          <point x="35.0" y="0.0">
+          </point>
+          <point x="40.0" y="10.0">
+          </point>
+          <point x="42.5" y="5.0">
+          </point>
+          <point x="45.0" y="5.0">
+          </point>
+        </points>
+        <line_color>
+          <color red="255" green="0" blue="0">
+          </color>
+        </line_color>
+        <arrow_length>10</arrow_length>
+        <rules>
+          <rule name="Show" prop_id="visible" out_exp="false">
+            <exp bool_exp="pv0">
+              <value>true</value>
+            </exp>
+            <pv_name>$(system)HTRCV0:HTRON</pv_name>
+          </rule>
+        </rules>
+      </widget>
+    </widget>
+  </widget>
+  <widget type="polyline" version="2.0.0">
+    <name>Polyline_108</name>
+    <x>425</x>
+    <y>825</y>
+    <width>45</width>
+    <height>10</height>
+    <visible>false</visible>
+    <points>
+      <point x="0.0" y="5.0">
+      </point>
+      <point x="2.5" y="5.0">
+      </point>
+      <point x="5.0" y="0.0">
+      </point>
+      <point x="10.0" y="10.0">
+      </point>
+      <point x="15.0" y="0.0">
+      </point>
+      <point x="20.0" y="10.0">
+      </point>
+      <point x="25.0" y="0.0">
+      </point>
+      <point x="30.0" y="10.0">
+      </point>
+      <point x="35.0" y="0.0">
+      </point>
+      <point x="40.0" y="10.0">
+      </point>
+      <point x="42.5" y="5.0">
+      </point>
+      <point x="45.0" y="5.0">
+      </point>
+    </points>
+    <line_color>
+      <color red="255" green="0" blue="0">
+      </color>
+    </line_color>
+    <arrow_length>10</arrow_length>
+    <rules>
+      <rule name="Heater On" prop_id="visible" out_exp="false">
+        <exp bool_exp="pv0">
+          <value>true</value>
+        </exp>
+        <pv_name>$(system)HTRCV0:HTRON</pv_name>
+      </rule>
+    </rules>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Group_16</name>
+    <x>425</x>
+    <y>825</y>
+    <width>45</width>
+    <height>20</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_44</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Heater Display</description>
+          <file>../Common/cryo-embedded-displays/HeaterCompensation.bob</file>
+          <macros>
+            <dev>RFCOMP</dev>
+            <htr1>HTRCV0</htr1>
+            <htr2>HTR041</htr2>
+            <intlk1>HTCV0</intlk1>
+            <intlk2>HT041</intlk2>
+            <IntlkCon>LT041 &lt; 10%</IntlkCon>
+          </macros>
+          <target>window</target>
+        </action>
+      </actions>
+      <text></text>
+      <width>45</width>
+      <height>20</height>
+      <transparent>true</transparent>
+      <rules>
+        <rule name="Show" prop_id="name" out_exp="false">
+          <exp bool_exp="pv0&gt;=0.1">
+            <value>Action Button_7</value>
+          </exp>
+          <pv_name>sim://sine</pv_name>
+        </rule>
+      </rules>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+    <widget type="group" version="3.0.0">
+      <name>Group_19</name>
+      <width>45</width>
+      <height>10</height>
+      <style>3</style>
+      <transparent>true</transparent>
+      <widget type="polyline" version="2.0.0">
+        <name>Polyline_67</name>
+        <width>45</width>
+        <height>10</height>
+        <visible>false</visible>
+        <points>
+          <point x="0.0" y="5.0">
+          </point>
+          <point x="2.5" y="5.0">
+          </point>
+          <point x="5.0" y="0.0">
+          </point>
+          <point x="10.0" y="10.0">
+          </point>
+          <point x="15.0" y="0.0">
+          </point>
+          <point x="20.0" y="10.0">
+          </point>
+          <point x="25.0" y="0.0">
+          </point>
+          <point x="30.0" y="10.0">
+          </point>
+          <point x="35.0" y="0.0">
+          </point>
+          <point x="40.0" y="10.0">
+          </point>
+          <point x="42.5" y="5.0">
+          </point>
+          <point x="45.0" y="5.0">
+          </point>
+        </points>
+        <line_color>
+          <color red="255" green="0" blue="0">
+          </color>
+        </line_color>
+        <arrow_length>10</arrow_length>
+        <rules>
+          <rule name="Show" prop_id="visible" out_exp="false">
+            <exp bool_exp="pv0">
+              <value>true</value>
+            </exp>
+            <pv_name>$(system)HTRCV0:HTRON</pv_name>
+          </rule>
+        </rules>
+      </widget>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Group_37</name>
+    <x>760</x>
+    <y>825</y>
+    <width>45</width>
+    <height>20</height>
+    <style>3</style>
+    <transparent>true</transparent>
+    <widget type="action_button" version="3.0.0">
+      <name>Action Button_50</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Heater Display</description>
+          <file>../Common/cryo-embedded-displays/HeaterCompensation.bob</file>
+          <macros>
+            <dev>RFCOMP</dev>
+            <htr1>HTRCV0</htr1>
+            <htr2>HTR041</htr2>
+            <intlk1>HTCV0</intlk1>
+            <intlk2>HT041</intlk2>
+            <IntlkCon>LT041 &lt; 10%</IntlkCon>
+          </macros>
+          <target>window</target>
+        </action>
+      </actions>
+      <text></text>
+      <width>45</width>
+      <height>20</height>
+      <transparent>true</transparent>
+      <rules>
+        <rule name="Show" prop_id="name" out_exp="false">
+          <exp bool_exp="pv0&gt;=0.1">
+            <value>Action Button_7</value>
+          </exp>
+          <pv_name>sim://sine</pv_name>
+        </rule>
+      </rules>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+    <widget type="group" version="3.0.0">
+      <name>Group_38</name>
+      <width>45</width>
+      <height>10</height>
+      <style>3</style>
+      <transparent>true</transparent>
+      <widget type="polyline" version="2.0.0">
+        <name>Polyline_77</name>
+        <width>45</width>
+        <height>10</height>
+        <visible>false</visible>
+        <points>
+          <point x="0.0" y="5.0">
+          </point>
+          <point x="2.5" y="5.0">
+          </point>
+          <point x="5.0" y="0.0">
+          </point>
+          <point x="10.0" y="10.0">
+          </point>
+          <point x="15.0" y="0.0">
+          </point>
+          <point x="20.0" y="10.0">
+          </point>
+          <point x="25.0" y="0.0">
+          </point>
+          <point x="30.0" y="10.0">
+          </point>
+          <point x="35.0" y="0.0">
+          </point>
+          <point x="40.0" y="10.0">
+          </point>
+          <point x="42.5" y="5.0">
+          </point>
+          <point x="45.0" y="5.0">
+          </point>
+        </points>
+        <line_color>
+          <color red="255" green="0" blue="0">
+          </color>
+        </line_color>
+        <arrow_length>10</arrow_length>
+        <rules>
+          <rule name="Show" prop_id="visible" out_exp="false">
+            <exp bool_exp="pv0">
+              <value>true</value>
+            </exp>
+            <pv_name>$(system)HTRCV0:HTRON</pv_name>
+          </rule>
+        </rules>
+      </widget>
     </widget>
   </widget>
 </display>
